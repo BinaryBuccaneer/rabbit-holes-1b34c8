@@ -6,7 +6,7 @@
     <atom:link href="https://binarybuccaneer.github.io/rabbit-holes-1b34c8/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Strange true stories, written by Claude and voiced with ElevenLabs. Private feed.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 11:03:57 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 12:49:13 +0000</lastBuildDate>
     <itunes:author>Abhi</itunes:author>
     <itunes:image href="https://binarybuccaneer.github.io/rabbit-holes-1b34c8/cover.jpg"/>
     <image><url>https://binarybuccaneer.github.io/rabbit-holes-1b34c8/cover.jpg</url><title>Rabbit Holes</title><link>https://binarybuccaneer.github.io/rabbit-holes-1b34c8/</link></image>
@@ -14,6 +14,281 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <podcast:locked>yes</podcast:locked>
+    <item>
+      <title>Wealth clans</title>
+      <guid isPermaLink="false">7d8a61f5-6885-5c4a-94d9-18e6cc629549</guid>
+      <pubDate>Tue, 01 Dec 2026 12:49:13 +0000</pubDate>
+      <description>South Korea&#x27;s chaebol, the family-run conglomerates whose name means roughly &quot;wealth clan&quot;. How a dried-fish shop and a stolen cow became Samsung and Hyundai, how families control trillion-dollar companies with a 2% stake, the pardons &quot;for the economy&quot;, the family wars (rival orders from one father, a mother trying to un-adopt LG&#x27;s chairman, the &quot;divorce of the century&quot;), life inside, and the wild 2026 of AI chips, half-million-dollar bonuses and a stock market that doubled and halved.</description>
+      <content:encoded><![CDATA[<p>South Korea&#x27;s chaebol, the family-run conglomerates whose name means roughly &quot;wealth clan&quot;. How a dried-fish shop and a stolen cow became Samsung and Hyundai, how families control trillion-dollar companies with a 2% stake, the pardons &quot;for the economy&quot;, the family wars (rival orders from one father, a mother trying to un-adopt LG&#x27;s chairman, the &quot;divorce of the century&quot;), life inside, and the wild 2026 of AI chips, half-million-dollar bonuses and a stock market that doubled and halved.</p>
+<p><a href="obsidian://open?vault=Obsidian%20Vault&amp;file=Podcasts%2FRabbit%20Holes%2FWealth%20clans">Read along in Obsidian</a></p>
+<hr/>
+<p><b>NORA:</b> Picture June 1998. Panmunjom. The truce village sitting right on the border between North and South Korea. Probably the most heavily fortified strip of land on Earth.</p>
+<p><b>BEN:</b> Razor wire, landmines, soldiers staring at each other with binoculars. Got it.</p>
+<p><b>NORA:</b> Now picture a convoy of trucks rolling straight toward it. And packed into the back of those trucks... are five hundred cows.</p>
+<p><b>BEN:</b> [deadpan] Tactical cows?</p>
+<p><b>NORA:</b> Korean beef cattle. And riding out front is an eighty-two-year-old man who is about to cross into the North at Panmunjom. With official permission. Which, for a South Korean civilian, is almost unheard of. CNN is carrying the whole thing live.</p>
+<p><b>BEN:</b> Who has the pull to just... roll five hundred cows through a minefield?</p>
+<p><b>NORA:</b> Chung Ju-yung. The founder of Hyundai. And the whole stunt is basically a sixty-year-old I.O.U. for one specific cow.</p>
+<p><b>BEN:</b> [laughs] One cow?</p>
+<p><b>NORA:</b> Back in the nineteen-thirties, he&#x27;s a poor farmer&#x27;s kid in a village that&#x27;s now in North Korea. Keeps trying to run away to the city; his dad keeps tracking him down and hauling him back. On his final escape, he grabs the cash his father just got from selling the family cow—about seventy won—and heads for Seoul.</p>
+<p><b>BEN:</b> So he robbed his own dad&#x27;s cow fund.</p>
+<p><b>NORA:</b> And sixty years later, he settles the tab. Five hundred cattle in June, then another five hundred and one in October.</p>
+<p><b>BEN:</b> Wait—why the odd one at the end?</p>
+<p><b>NORA:</b> One thousand and one cows for the one he stole. A thousand-to-one return, plus a spare.</p>
+<p><b>BEN:</b> [laughs] Honestly, solid interest rate. No notes.</p>
+<p><b>NORA:</b> Then he walks back south to one of the biggest business empires in Asia. Heartwarming, right?</p>
+<p><b>BEN:</b> I&#x27;m tearing up a little, yeah.</p>
+<p><b>NORA:</b> Two years later, his sons were waving rival executive orders in each other&#x27;s faces—both signed by him—in an all-out war to carve up the company.</p>
+<p><b>BEN:</b> [sighs] Ah. There&#x27;s the catch.</p>
+<p><b>NORA:</b> And right there, you&#x27;ve basically got the whole episode.</p>
+<p><b>BEN:</b> Welcome to Rabbit Holes. I&#x27;m Ben.</p>
+<p><b>NORA:</b> And I&#x27;m Nora. Today, we are going down South Korea&#x27;s biggest, weirdest, richest rabbit hole: the chaebol.</p>
+<p><b>BEN:</b> A word I have definitely nodded along to in articles while privately having no idea what it means.</p>
+<p><b>NORA:</b> Literally? It&#x27;s written with the same two Chinese characters as the Japanese word zaibatsu. &quot;Wealth&quot; and &quot;clan&quot;.</p>
+<p><b>BEN:</b> &quot;Wealth clan.&quot; Sounds like either a medieval crime syndicate or a really pretentious synth band.</p>
+<p><b>NORA:</b> [laughs] Closer to the first one, honestly. These are South Korea&#x27;s giant, family-controlled conglomerates. Samsung, Hyundai, SK, LG, Lotte, Hanwha. Each one isn&#x27;t just a company—it&#x27;s a sprawling constellation of dozens, sometimes over a hundred companies, with one founding family sitting at the controls.</p>
+<p><b>BEN:</b> Give me a sense of scale. How big are we talking?</p>
+<p><b>NORA:</b> In 2024, Samsung Group&#x27;s total sales were equal to about thirteen percent of South Korea&#x27;s entire GDP. Add up the top five groups, and their sales equal roughly forty percent of GDP.</p>
+<p><b>BEN:</b> Hang on—sales aren&#x27;t GDP. That&#x27;s apples and oranges.</p>
+<p><b>NORA:</b> Thank you for saving us from ten angry emails from economics PhDs. Yes, it&#x27;s a comparison of scale, not a strict GDP share. Want an even cleaner stat? Earlier this year, just two companies—Samsung Electronics and SK Hynix—made up more than half of the entire Korean stock market.</p>
+<p><b>BEN:</b> Half the stock market. Two companies. If one of their CEOs sneezes, does the whole country catch a cold?</p>
+<p><b>NORA:</b> Pretty much. And their reach into ordinary life is wild. If you lived in Seoul, you could be born in a Samsung hospital, live in an apartment built by Samsung, insure your life with Samsung Life, and spend your Saturday at a Samsung theme park—which, for years, kind of secretly controlled the entire Samsung empire.</p>
+<p><b>BEN:</b> Hold everything. A theme park controlled Samsung?</p>
+<p><b>NORA:</b> We&#x27;ll get there.</p>
+<p><b>BEN:</b> You can&#x27;t drop &quot;rollercoaster holding company&quot; and just keep walking!</p>
+<p><b>NORA:</b> Watch me. Because first we need to see how these families got this huge, how they boss around trillion-dollar companies while barely owning any stock in them, the Succession-level family blood feuds, what it&#x27;s actually like to work inside the machine—and then the completely unhinged year they&#x27;ve just had. Because 2026 for the chaebol has been... genuinely deranged.</p>
+<p><b>BEN:</b> Okay, buckle me in. Where do we start?</p>
+<p><b>NORA:</b> Rewind to 1960. South Korea is devastated. The Korean War has flattened the country, and per person it&#x27;s about as poor as Ghana, depending which data series you pull.</p>
+<p><b>BEN:</b> Wait—was Samsung even around yet?</p>
+<p><b>NORA:</b> Already twenty-two years old. Started in 1938 in the city of Daegu as a tiny trading shop selling dried fish, fruit, vegetables, and noodles. Founded by a twenty-eight-year-old named Lee Byung-chul. And &quot;Samsung&quot; means &quot;three stars.&quot;</p>
+<p><b>BEN:</b> From dried fish and noodles to the silicon brain inside my laptop. Hell of a pivot.</p>
+<p><b>NORA:</b> With some very shady detours. By the late fifties, Lee is reportedly the richest man in Korea—and, as one historian put it, a walking symbol of corruption.</p>
+<p><b>BEN:</b> Usually those two titles travel together.</p>
+<p><b>NORA:</b> Then comes May 1961. A general named Park Chung-hee seizes power in a military coup. One of the junta&#x27;s very first moves is publishing a list of &quot;corrupt businessmen&quot; and throwing big tycoons in jail. Guess whose name is right at the top?</p>
+<p><b>BEN:</b> The dried-fish baron.</p>
+<p><b>NORA:</b> Mister Three Stars himself. Who conveniently happens to be in Tokyo when the soldiers start knocking.</p>
+<p><b>BEN:</b> [laughs] Smart man. Stay in Tokyo, order some ramen, wait it out.</p>
+<p><b>NORA:</b> That&#x27;s what a normal person would do. Instead, he flies straight back to Seoul, sits down with the general, and within days... every single jailed businessman walks free.</p>
+<p><b>BEN:</b> What on earth did he say in that room?</p>
+<p><b>NORA:</b> It was a classic Faustian bargain. Park forgives their past sins, and in return, they build the exact industries the country needs. The general gets his industrial miracle; the tycoons get cheap state-backed credit and protection. And Lee doesn&#x27;t just get off the hook—he becomes the first head of Korea&#x27;s big-business lobby.</p>
+<p><b>BEN:</b> So the military dictatorship and the billionaires just shook hands and went into business together.</p>
+<p><b>NORA:</b> With one terrifying board member. Starting in 1965, Park personally chaired a monthly export-promotion meeting. Cabinet ministers, the central bank governor, and the chaebol bosses, all sitting in one room every single month while the dictator checked if they&#x27;d hit their export targets. He did that every month until he was assassinated in 1979.</p>
+<p><b>BEN:</b> Imagine that as your monthly performance review. No &quot;let&#x27;s circle back next quarter&quot; when the guy across the table runs the secret police.</p>
+<p><b>NORA:</b> [laughs] Hit your targets, though, and you got policy loans at interest rates below inflation—literally free money. And in 1972, when these companies were choking on private debt, Park just signed an emergency decree freezing the loans. Ordinary savers basically got forced to bail out the conglomerates.</p>
+<p><b>BEN:</b> Incredible. Heads the tycoons win, tails your grandma&#x27;s savings account loses.</p>
+<p><b>NORA:</b> And it wasn&#x27;t all smooth sailing. In 1966, a Samsung fertilizer plant got caught smuggling tons of saccharin—the artificial sweetener—disguised as construction material.</p>
+<p><b>BEN:</b> Smuggling fake sugar? In cement bags?</p>
+<p><b>NORA:</b> It blew up into a massive scandal. So massive that inside the National Assembly, an opposition lawmaker—a former street-gang boss named Kim Du-han—walked up and hurled a can of actual human excrement at the cabinet ministers.</p>
+<p><b>BEN:</b> [laughs] Wait—in parliament?!</p>
+<p><b>NORA:</b> Right on the floor. Some accounts say he yelled something like, &quot;Eat this saccharin!&quot;</p>
+<p><b>BEN:</b> You know, say what you will about Korean politics, nobody ever accuses them of being subtle.</p>
+<p><b>NORA:</b> Lee Byung-chul ended up &quot;donating&quot; the fertilizer plant to the state and stepping back for a while—which, in chaebol terms, is practically the electric chair.</p>
+<p><b>BEN:</b> Okay, where&#x27;s our cow guy in all of this?</p>
+<p><b>NORA:</b> Chung Ju-yung is out here speed-running capitalism. Dock worker, rice delivery boy, rice-shop owner, auto garage, construction company. Then in 1971, he decides Hyundai is going to build massive ocean-going ships. Small catch: he has no shipyard, no ships, and has never built a boat in his life.</p>
+<p><b>BEN:</b> Minor details.</p>
+<p><b>NORA:</b> So he flies to London to beg for foreign loans. The story—as he loved telling it—is that he pulls a Korean five-hundred-won banknote out of his pocket. On the back is an engraving of a turtle ship, an armored Korean warship from the fifteen-nineties. And he tells the British: look, we were building ironclad warships centuries before you guys were.</p>
+<p><b>BEN:</b> No way a banker actually fell for a banknote pitch.</p>
+<p><b>NORA:</b> According to him, the British shipping adviser loved the chutzpah, and Barclays said fine—get a real customer first. So Chung tracks down a Greek shipping magnate and talks him into ordering two giant oil tankers from a shipyard that is currently an empty beach.</p>
+<p><b>BEN:</b> [laughs] That&#x27;s not entrepreneurship, that&#x27;s a Jedi mind trick.</p>
+<p><b>NORA:</b> And then he builds the shipyard and the tankers at the exact same time. Now, quick caveat: most of the snappy dialogue there comes from Chung&#x27;s own memoir, and humility was not his brand. But the shipyard in Ulsan is very real, and it grew into one of the largest on Earth.</p>
+<p><b>BEN:</b> Please tell me at least one founder started normally. No stolen cows, no parliamentary poop.</p>
+<p><b>NORA:</b> [laughs] Fine, let&#x27;s do Lotte. Shin Kyuk-ho leaves for Japan in 1941 with eighty yen in his pocket. Delivers milk and newspapers, goes to night school for chemistry, and after the war starts making chewing gum in Tokyo. And he names his gum company after Charlotte—the heroine of Goethe&#x27;s tragic novel, The Sorrows of Young Werther.</p>
+<p><b>BEN:</b> Wait. Isn&#x27;t that the famous German novel about suicidal heartbreak?</p>
+<p><b>NORA:</b> Doomed love, total despair, and he thought: yes, minty fresh! Today, Lotte owns the tallest skyscraper in South Korea.</p>
+<p><b>BEN:</b> So Korea&#x27;s tallest tower is technically named after an eighteenth-century literary crush.</p>
+<p><b>NORA:</b> And LG? Started in 1947 with a jar of face cream called Lucky Cream. That&#x27;s the L. The G was Goldstar, their electronics arm.</p>
+<p><b>BEN:</b> Lucky Goldstar. Sounds like a slot machine in Macau.</p>
+<p><b>NORA:</b> Put it all together and the model worked—absurdly well. South Korea went from postwar rubble to an industrial superpower in one human lifetime. Except there was a ticking bomb underneath it. The chaebol grew on mountains of borrowed cash, assuming the government would never, ever let them go under.</p>
+<p><b>BEN:</b> Classic too-big-to-fail.</p>
+<p><b>NORA:</b> Until 1997, when the Asian financial crisis detonated. Hanbo Steel went bust in January. Kia collapsed in July. By December, South Korea was taking a fifty-seven-billion-dollar emergency rescue from the IMF.</p>
+<p><b>BEN:</b> And who took the hardest fall?</p>
+<p><b>NORA:</b> Daewoo. The number-two conglomerate in the entire country. Its founder, Kim Woo-choong, had written a mega-bestselling memoir called It&#x27;s a Big World and There&#x27;s Lots to Be Done.</p>
+<p><b>BEN:</b> [laughs] Oh, I can already feel the irony coming.</p>
+<p><b>NORA:</b> In 1999, Daewoo implodes under at least fifty billion dollars in debt. Kim heads abroad on a business trip... and just forgets to fly home.</p>
+<p><b>BEN:</b> Hey, he warned everybody! It&#x27;s a big world!</p>
+<p><b>NORA:</b> [laughs] Spent almost six years on the run, mostly chilling in France while laid-off Daewoo workers pasted &quot;Wanted&quot; posters of him around Seoul. He finally flies back in 2005, gets cuffed at the airport, and gets sentenced to ten years in prison.</p>
+<p><b>BEN:</b> Ten years! Okay, finally, somebody actually faces the music.</p>
+<p><b>NORA:</b> Until he got a presidential pardon about a year and a half later.</p>
+<p><b>BEN:</b> [sighs] Of course he did.</p>
+<p><b>NORA:</b> Get used to that. Pardons are practically a loyalty program here. One last detail from the 1997 wreckage, because it&#x27;s going to blow up the plot later: the government forced the surviving chaebol to swap divisions. LG&#x27;s memory-chip arm got shoved into Hyundai&#x27;s chip company. That mashup was renamed Hynix. And in 2012, SK Group bought it.</p>
+<p><b>BEN:</b> Why do I feel like you just set a Chekhov&#x27;s gun on the table?</p>
+<p><b>NORA:</b> Because in 2026, that cast-off chip company steals the entire show. Bookmark the word Hynix.</p>
+<p><b>BEN:</b> Bookmarked. Now—you owe me an amusement park.</p>
+<p><b>NORA:</b> Right. Meet Samsung&#x27;s current executive chairman, Lee Jae-yong. Grandson of the dried-fish guy. Take a wild guess: what percentage of Samsung Electronics does he personally own?</p>
+<p><b>BEN:</b> It&#x27;s his family&#x27;s crown jewel, so... thirty percent? Twenty-five?</p>
+<p><b>NORA:</b> About one point seven percent.</p>
+<p><b>BEN:</b> Wait—one point seven?! Not seventeen?</p>
+<p><b>NORA:</b> One point seven. And that&#x27;s completely standard. Across Korea&#x27;s big conglomerates, the owning families directly hold less than four percent of their companies, on average.</p>
+<p><b>BEN:</b> Okay, math check. How do you rule an empire with less than two percent of the shares?</p>
+<p><b>NORA:</b> Chains of companies owning other companies. Lee Jae-yong owns roughly twenty-two percent of Samsung C and T, a construction and trading arm. Samsung C and T owns about nineteen percent of Samsung Life, the giant insurer. Samsung Life owns about eight and a half percent of Samsung Electronics. Stack the family&#x27;s personal shares, the affiliate stakes, and the family foundations together, and suddenly the family controls a massive voting bloc without paying for it.</p>
+<p><b>BEN:</b> Like Russian nesting dolls, except the tiniest doll at the very top gets to drive the tank.</p>
+<p><b>NORA:</b> [laughs] Exactly. And for years, the crucial doll sitting near the top of Samsung&#x27;s chain was a theme park company: Samsung Everland. In 1996, Everland sold convertible bonds super cheaply to young Lee Jae-yong and his sisters. Those bonds turned into shares, and boom—he was Everland&#x27;s biggest owner.</p>
+<p><b>BEN:</b> So he basically won control of one of the world&#x27;s biggest tech empires through a rollercoaster park.</p>
+<p><b>NORA:</b> Bloomberg literally ran the headline: &quot;The Amusement Park That Controls Samsung.&quot;</p>
+<p><b>BEN:</b> [laughs] That sounds like an episode of Scooby-Doo written by the Financial Times.</p>
+<p><b>NORA:</b> Then in 2015, the theme park company—by then renamed—merged with Samsung C and T on terms critics said wildly favored Lee Jae-yong over regular investors. An American hedge fund, Elliott, tried to block it. It came down to a shareholder vote, and the decisive &quot;yes&quot; came from the National Pension Service. Korea&#x27;s state retirement fund.</p>
+<p><b>BEN:</b> Wait—ordinary people&#x27;s pension money bailed out his succession merger?</p>
+<p><b>NORA:</b> It sure did. And the health minister overseeing the pension fund later went to prison for pressuring them to vote yes.</p>
+<p><b>BEN:</b> Yikes.</p>
+<p><b>NORA:</b> Oh, we haven&#x27;t even gotten to the horses yet.</p>
+<p><b>BEN:</b> [deadpan] Sorry, horses?</p>
+<p><b>NORA:</b> 2016. President Park Geun-hye—yes, the daughter of our 1961 coup general—gets brought down by a blockbuster scandal involving her secretive confidante, Choi Soon-sil. Turns out Samsung had been bankrolling Choi&#x27;s daughter&#x27;s equestrian career, right down to buying her prize dressage horses. Korean papers dubbed it &quot;equine bribery.&quot;</p>
+<p><b>BEN:</b> [laughs] &quot;Equine bribery.&quot; Imagine explaining that charge to your cellmate.</p>
+<p><b>NORA:</b> Lee Jae-yong gets convicted in 2017—five years in prison. Cut and suspended on appeal, so he&#x27;s out in about a year. Then the Supreme Court steps in and says, actually, no, the horses definitely count as bribes. Back to prison in 2021. Paroled seven months later. And in August 2022? Presidential pardon. Official reason: to help, quote, &quot;overcome the economic crisis.&quot;</p>
+<p><b>BEN:</b> Ding, ding, ding. There&#x27;s the loyalty program.</p>
+<p><b>NORA:</b> It runs in the blood. His dad, Lee Kun-hee, was convicted twice and pardoned twice. The second time, in 2009, the president issued a special one-man pardon—literally just him—so he could get back to lobbying the International Olympic Committee to bring the Winter Olympics to Korea.</p>
+<p><b>BEN:</b> Wait... did it work?</p>
+<p><b>NORA:</b> PyeongChang, 2018.</p>
+<p><b>BEN:</b> [laughs] Okay, I hate that I&#x27;m slightly impressed by the hustle.</p>
+<p><b>NORA:</b> SK&#x27;s chairman? Pardoned in 2015, &quot;for the economy.&quot; And my personal hall-of-fame entry: Hanwha. In 2007, Chairman Kim Seung-youn finds out his son got roughed up in a Seoul bar fight. Does he call the cops? No. He rounds up his bodyguards and some local gangsters, abducts the bar workers, and personally joins in beating them up.</p>
+<p><b>BEN:</b> A billionaire chairman went full Liam Neeson over a bar brawl?!</p>
+<p><b>NORA:</b> A court found he took part himself. Sentenced to eighteen months in jail. Shows up to his appeal in a hospital gown, gets the sentence suspended, and the very next year? Pardoned. To, quote, &quot;create jobs and revive the economy.&quot;</p>
+<p><b>BEN:</b> At this point &quot;revive the economy&quot; is just Korean for &quot;Get Out of Jail Free.&quot;</p>
+<p><b>NORA:</b> Here&#x27;s the wrinkle that messes with your head, though. When Lee Jae-yong got his pardon in 2022, polls showed roughly two-thirds of South Koreans actually supported letting him out.</p>
+<p><b>BEN:</b> Wait—why? After the horses and the pension fund?</p>
+<p><b>NORA:</b> Hang onto that question. It&#x27;s the beating heart of this whole story.</p>
+<p><b>BEN:</b> Fair enough. You also promised me Shakespearean family bloodshed.</p>
+<p><b>NORA:</b> Let&#x27;s go back to Hyundai. March 2000. Our cow founder, Chung Ju-yung, is eighty-four and failing in health. Two of his sons are co-chairmen, and they are at each other&#x27;s throats. Son number two fires a top ally of son number five. Son number five&#x27;s camp immediately cancels the firing and strips son number two of his title. So son number two pulls out a trump card: an order signed by their father putting himself back in charge.</p>
+<p><b>BEN:</b> Did Dad even know what he was signing?</p>
+<p><b>NORA:</b> Two weeks later, the old man drags himself to a management meeting and names son number five sole chairman.</p>
+<p><b>BEN:</b> [laughs] Classic move—just tell whichever kid is currently in the room that they&#x27;re your favorite.</p>
+<p><b>NORA:</b> Korean papers called it the War of the Princes. It shattered Hyundai into pieces. Son two walked off with the car business—that&#x27;s today&#x27;s Hyundai Motor Group, now run by his son. Son six got the shipyards. Son five kept the rump group, including the North Korea business—and his chapter turns genuinely tragic. In 2003, facing indictment over secret cash payments to North Korea, he took his own life.</p>
+<p><b>BEN:</b> [sighs] God. That&#x27;s bleak.</p>
+<p><b>NORA:</b> It really is. When the family business is the inheritance, every succession turns into civil war. Take Lotte in 2015. The older brother and their ninety-two-year-old founder-father try to kick the younger brother off the board of Lotte&#x27;s Japanese holding company. The younger brother counter-coups—and the board ousts the founder himself as chairman.</p>
+<p><b>BEN:</b> Wait. He fired his own ninety-two-year-old dad?</p>
+<p><b>NORA:</b> One news outlet literally ran the headline: &quot;Son demotes Dad.&quot; Soon there were bitter fights over the father&#x27;s mental state, until a court appointed him a legal guardian. The younger brother, Shin Dong-bin, won and still runs Lotte today.</p>
+<p><b>BEN:</b> Is there even one chaebol family that just has a normal Thanksgiving?</p>
+<p><b>NORA:</b> LG was supposed to be the wholesome exception! Three generations, zero public feuds. Except LG had a strict Confucian rule: the crown only goes to the eldest son. So when the chairman, Koo Bon-moo, had no surviving son, he legally adopted his own nephew, Koo Kwang-mo, who took over as chairman in 2018 at age forty.</p>
+<p><b>BEN:</b> Corporate dynasty meets Roman Empire. Very Julius Caesar and Octavian.</p>
+<p><b>NORA:</b> Until 2023, when his adoptive mother and his sisters sued him to re-slice the estate. They lost in February this year. So the mother took it to family court... to legally dissolve the adoption.</p>
+<p><b>BEN:</b> Hold on. She sued to un-adopt the chairman of LG?</p>
+<p><b>NORA:</b> She literally tried to un-adopt him. The family court threw it out in September, and she&#x27;s appealing, saying she doesn&#x27;t believe she can continue her relationship with him as his mother.</p>
+<p><b>BEN:</b> Imagine checking your work email and seeing &quot;Mom has filed an appeal to stop being your mom.&quot;</p>
+<p><b>NORA:</b> And then there&#x27;s the main event: Korea&#x27;s &quot;divorce of the century.&quot; SK Group&#x27;s chairman, Chey Tae-won—it&#x27;s the same Korean surname people usually spell Choi, though his family spells it C-H-E-Y, closer to how it actually sounds. Back in 1988, he married Roh Soh-yeong, the daughter of Korea&#x27;s sitting president, Roh Tae-woo.</p>
+<p><b>BEN:</b> Literally marrying into the presidency. Subtle.</p>
+<p><b>NORA:</b> Oh, it was very subtle. Four years later, SK won the license for Korea&#x27;s second mobile phone network with the highest score—and had to hand it straight back because the public went ballistic over favoritism.</p>
+<p><b>BEN:</b> [laughs] Turns out &quot;my father-in-law is the president&quot; raises a few eyebrows.</p>
+<p><b>NORA:</b> Jump to 2015: Chey publicly admits he&#x27;s been having an affair and has a child with another woman. Divorce proceedings begin. In 2024, an appeals court drops a bombshell—ordering him to pay his ex-wife nearly one-point-four trillion won, roughly a billion dollars. Biggest divorce award in Korean history. Why so high? Because the court credited an alleged thirty-billion-won slush fund her presidential father had supposedly slipped to SK decades earlier as her family&#x27;s contribution to the empire.</p>
+<p><b>BEN:</b> Wait—her legal argument was &quot;my dad illegally funneled cash to your company, so I want my cut&quot;?</p>
+<p><b>NORA:</b> Essentially! And in October 2025, the Supreme Court stepped in and tossed that whole argument out. They said if that money existed, it almost certainly came from bribes the ex-president took—calling his conduct &quot;antisocial, unethical and immoral&quot;—and you don&#x27;t get marital credit for illegal bribe money.</p>
+<p><b>BEN:</b> [laughs] That is a brutal ruling. &quot;Sorry, ma&#x27;am, crooked dad money isn&#x27;t a marital asset.&quot;</p>
+<p><b>NORA:</b> Even without the slush fund, though, the retrial in July this year still ordered him to pay nine hundred and forty-four billion won—about six hundred and fifty to seven hundred million dollars—in cash. Then last week, he offered to pay the full amount if she&#x27;d settle. Two days later, her lawyers said no. Drop your appeal first, then we&#x27;ll talk.</p>
+<p><b>BEN:</b> So as we&#x27;re sitting here on December first...</p>
+<p><b>NORA:</b> Still stuck at the Supreme Court. Round two.</p>
+<p><b>BEN:</b> Okay, pause the billionaires for a second. What about the normal people who actually keep the lights on? What&#x27;s it like working inside one of these monsters?</p>
+<p><b>NORA:</b> First, you have to survive the entrance exam. Samsung runs its own SAT-style test—the GSAT. In 2016, NPR reported roughly a hundred thousand people sat it on a single Sunday.</p>
+<p><b>BEN:</b> A hundred thousand applicants... for one company. Why put yourself through that?</p>
+<p><b>NORA:</b> One word: pay. In South Korea, the average worker at a big conglomerate makes roughly double what someone at a small or mid-sized firm makes—about six million won a month versus three million. And the big firms only employ around twelve percent of regular wage workers.</p>
+<p><b>BEN:</b> So it&#x27;s basically the Hunger Games for a stable middle-class life.</p>
+<p><b>NORA:</b> Nail it, and you&#x27;re a &quot;Samsung Man.&quot; One author compared it to 1950s America—good salary, better loan terms, huge boost in the marriage market.</p>
+<p><b>BEN:</b> And once you&#x27;re through the gates, what&#x27;s the vibe?</p>
+<p><b>NORA:</b> Historically? Intense bordering on cultish. In 1993, Chairman Lee Kun-hee summoned around two hundred top executives to a hotel in Frankfurt, told them Samsung&#x27;s product quality was an embarrassment, and delivered his famous line: &quot;Change everything except your wife and children.&quot;</p>
+<p><b>BEN:</b> [laughs] That&#x27;s a punchy hotel conference.</p>
+<p><b>NORA:</b> Two years later, he discovers new Samsung phones he&#x27;d handed out as New Year&#x27;s gifts are defective. So at the Gumi factory, in front of roughly two thousand employees, they pile up about a hundred and fifty thousand phones and fax machines, smash them with hammers, and torch the whole heap.</p>
+<p><b>BEN:</b> Not a corporate memo. A literal Viking funeral for bad phones.</p>
+<p><b>NORA:</b> And there&#x27;s a wild Reddit post—take it as one guy&#x27;s anecdote—from a former Samsung affiliate recruit describing a three-week induction boot camp in the mountains. Six a.m. to two a.m. Instructors screaming. Hundreds of new hires in matching blue uniforms rehearsing a giant synchronized LED-panel routine where one mistake meant everybody started from the top.</p>
+<p><b>BEN:</b> That&#x27;s not onboarding, that&#x27;s a Pyongyang stadium show.</p>
+<p><b>NORA:</b> He literally compared it to North Korea, though he noted Samsung has dropped that camp since. These days they&#x27;re trying hard to look chill and flat. Samsung banned using rank titles—executives started asking staff to call them by their initials. So Lee Jae-yong became &quot;J.Y.&quot;</p>
+<p><b>BEN:</b> &quot;Hey J.Y., quick sync?&quot; I don&#x27;t think I&#x27;d have the nerve.</p>
+<p><b>NORA:</b> Even better: SK&#x27;s chairman asked staff to call him... Tony.</p>
+<p><b>BEN:</b> [laughs] Tony! &quot;Morning, Tony, how&#x27;s the billion-dollar divorce?&quot;</p>
+<p><b>NORA:</b> Online, workers say the culture has softened a lot, though it&#x27;s still wildly team-dependent. One hardware engineer who moved from Apple in Cupertino to Samsung called it &quot;night and day&quot;—super rigid.</p>
+<p><b>BEN:</b> What about the legendary after-work drinking? Still a thing?</p>
+<p><b>NORA:</b> Hoesik—getting dragged out for barbecue and soju with your boss until midnight—is definitely fading. In 2026, more than half of Koreans in their twenties either don&#x27;t drink at all or drink less than once a month.</p>
+<p><b>BEN:</b> Gen Z quietly killing mandatory corporate liver damage. Respect.</p>
+<p><b>NORA:</b> Work hours are a live fight, too. Korea only cut the legal maximum workweek to fifty-two hours in 2018; before that it was sixty-eight.</p>
+<p><b>BEN:</b> Sixty-eight hours was the legal week?! That&#x27;s basically a part-time job on top of a full-time job.</p>
+<p><b>NORA:</b> And right now, the chip giants are lobbying hard to exempt top R&amp;D engineers from that fifty-two-hour cap. One Korean TV network summed up the debate with the headline: &quot;Are high earners not human?&quot;</p>
+<p><b>BEN:</b> [deadpan] Gonna go out on a limb and say Samsung&#x27;s legal team is still drafting their answer to that.</p>
+<p><b>NORA:</b> There&#x27;s a much darker chapter here too, and we shouldn&#x27;t gloss over it. Hwang Yu-mi joined a Samsung semiconductor line right out of high school. Two years later she had leukemia; in 2007, she died at twenty-three. Her father—a taxi driver—said Samsung offered him about a billion won to walk away. He refused.</p>
+<p><b>BEN:</b> A taxi driver going toe-to-toe with Samsung.</p>
+<p><b>NORA:</b> For over a decade. Activists eventually documented more than three hundred sick workers and over a hundred deaths. A crowdfunded movie about his fight, Another Promise, hit theaters in 2014. In 2018, Samsung finally gave a formal apology and set up a compensation fund—though without ever fully admitting the factories caused the cancers.</p>
+<p><b>BEN:</b> And I&#x27;m guessing unions weren&#x27;t exactly welcomed with balloons?</p>
+<p><b>NORA:</b> Samsung&#x27;s founder reportedly swore he&#x27;d never allow a union until he had dirt over his eyes. In 2019, Samsung Electronics&#x27; board chairman went to jail for union-busting. In 2020, Lee Jae-yong publicly apologized and ended the no-union rule. And in 2024 came the first strike in Samsung Electronics&#x27; fifty-five-year history.</p>
+<p><b>BEN:</b> Fifty-five years without a single strike.</p>
+<p><b>NORA:</b> Now—before we hit 2026, I feel like you&#x27;re waiting for a certain airline story.</p>
+<p><b>BEN:</b> If we do a whole chaebol episode and skip the macadamia nuts, listeners will riot.</p>
+<p><b>NORA:</b> First, learn one Korean word: gapjil. Gap is the stronger party in a contract; jil is a nasty suffix for behavior. Put them together and gapjil is bullying from the top—treating anyone below you like furniture.</p>
+<p><b>BEN:</b> Every workplace has a little of that, sure, but chaebol gapjil is Olympic-level.</p>
+<p><b>NORA:</b> December 2014, JFK airport. A Korean Air A380 is taxiing toward the runway. Sitting in first class is Heather Cho, Korean Air vice president and the chairman&#x27;s daughter. A flight attendant hands her macadamia nuts... still inside the unopened bag, instead of on a porcelain plate.</p>
+<p><b>BEN:</b> The horror.</p>
+<p><b>NORA:</b> She allegedly forces the chief purser to kneel and beg, smacks his knuckles with a tablet, and orders the plane back to the gate to kick him off—delaying two hundred and fifty passengers. A first-class passenger who complained afterward got... a model airplane and a wall calendar.</p>
+<p><b>BEN:</b> [laughs] &quot;Sorry our heiress hijacked your flight over trail mix, here&#x27;s a nice picture of a Boeing for your kitchen.&quot;</p>
+<p><b>NORA:</b> She got a year in prison, cut on appeal—out in about five months. The purser got demoted. Then in 2018, her younger sister allegedly threw a cup of water at an ad manager in a meeting. Their mother was later convicted of assaulting staff, including hurling scissors at them. By 2019, shareholders had seen enough and voted the father off Korean Air&#x27;s board—the first chaebol owner ever kicked off his own flagship board. He died thirteen days later.</p>
+<p><b>BEN:</b> The whole dynasty imploded over nuts, water, and scissors.</p>
+<p><b>NORA:</b> And there&#x27;s a brand-new postscript literally happening today, December first, 2026: Korean media report that Heather Cho&#x27;s shares in a Hanjin affiliate—she&#x27;s changed her name since—are going up for court auction, seized over unpaid taxes.</p>
+<p><b>BEN:</b> The macadamia curse refuses to quit.</p>
+<p><b>NORA:</b> [laughs] One more before we jump to 2026: maetgap. In 2010, a CEO from a company tied to SK&#x27;s founding family beat a protesting truck driver with a baseball bat—and then handed him twenty million won as payment for the beating.</p>
+<p><b>BEN:</b> He wrote him a receipt for assaulting him?!</p>
+<p><b>NORA:</b> That&#x27;s literally what maetgap means: &quot;beating money.&quot; And that incident helped inspire the psycho chaebol villain in Veteran, one of Korea&#x27;s biggest box-office hits.</p>
+<p><b>BEN:</b> Okay. We&#x27;ve done the history, the feuds, the nuts, the bats. You promised me an unhinged 2026. Lay it on me.</p>
+<p><b>NORA:</b> Remember our Chekhov&#x27;s gun—Hynix?</p>
+<p><b>BEN:</b> The cast-off chip company SK picked up in 2012.</p>
+<p><b>NORA:</b> Right. Modern AI runs on a specialty memory chip called HBM—High Bandwidth Memory. Picture skyscrapers of memory chips stacked right next to an AI processor. Nvidia can&#x27;t build data centers without mountains of it. SK Hynix nailed it first. Meanwhile, Samsung—the undisputed memory king of the world—spent roughly eighteen months failing Nvidia&#x27;s quality tests.</p>
+<p><b>BEN:</b> Wait. The company that makes a hundred thousand people take a Sunday exam... couldn&#x27;t pass Nvidia&#x27;s test?</p>
+<p><b>NORA:</b> [laughs] Brutal, right? In spring 2025, Samsung&#x27;s entire chip division made just four hundred billion won in quarterly profit—a ninety-four percent collapse.</p>
+<p><b>BEN:</b> Ouch.</p>
+<p><b>NORA:</b> And then came the wildest whiplash in tech history. February 2026: Samsung starts shipping the next generation, HBM4, and says it got there first. AI demand goes completely vertical. And this October, Samsung reports a single-quarter operating profit of a hundred and seven trillion won. Over eighty billion dollars. In ninety days.</p>
+<p><b>BEN:</b> Eighty billion dollars in one quarter?!</p>
+<p><b>NORA:</b> The biggest quarterly profit any tech company on Earth has ever posted—only Saudi Aramco has ever beaten it. And here&#x27;s my favorite absurd detail from that exact same earnings report: memory prices got so violently expensive that Samsung&#x27;s own smartphone division lost roughly four hundred and fifty million dollars that quarter.</p>
+<p><b>BEN:</b> [laughs] Wait—Samsung&#x27;s chip division priced its own phone division into a loss?!</p>
+<p><b>NORA:</b> Literally cannibalized itself! One analyst called Samsung &quot;a memory maker with a phone business attached&quot;—and the stock actually fell four percent that day. Meanwhile, back in June, SK Hynix briefly passed Samsung&#x27;s common shares to become Korea&#x27;s most valuable company—the first new number one on the Korean stock exchange since the year 2000. Samsung grumbled that its preferred shares should count too, which feels very on-brand.</p>
+<p><b>BEN:</b> The cast-off stepchild dethroned the golden child.</p>
+<p><b>NORA:</b> And the windfall hit the factory floor. SK Hynix sets aside ten percent of its operating profit for employee bonuses, with zero cap. This year, estimates put the average payout in the hundreds of thousands of dollars per worker, partly in stock.</p>
+<p><b>BEN:</b> Hold on. Regular engineers, pulling bonuses in the hundreds of thousands of dollars?</p>
+<p><b>NORA:</b> Naturally, Samsung&#x27;s workforce looked across the fence and went: excuse us. In May, nearly forty-eight thousand Samsung workers prepared to launch an eighteen-day general strike. The prime minister warned losses could hit a hundred trillion won if chip wafers had to be scrapped. Management caved about ninety minutes before the strike was due to start, and agreed to a bonus pool of ten and a half percent of chip profits.</p>
+<p><b>BEN:</b> Ninety minutes! That&#x27;s a movie ending.</p>
+<p><b>NORA:</b> Except Samsung pays bonuses by division. So engineers in Samsung&#x27;s struggling contract-manufacturing unit got a fraction of what the memory folks got. One engineer told MIT Technology Review that his own team leader told them all to jump ship to SK Hynix—and almost his entire thirty-person team applied.</p>
+<p><b>BEN:</b> [laughs] That&#x27;s a team leader who genuinely cares about his direct reports.</p>
+<p><b>NORA:</b> Now zoom out to the whole Korean stock market, because this part is pure fever dream. President Lee Jae-myung, elected in 2025, ran on a bold promise: get the KOSPI, Korea&#x27;s benchmark index, to five thousand. Early in 2025 it was sitting around two and a half thousand.</p>
+<p><b>BEN:</b> Doubling the national stock index as a campaign slogan. Ambitious.</p>
+<p><b>NORA:</b> It blew past five thousand in January 2026. Then six thousand. Seven. Eight. Nine. Hit an intraday record of nine thousand, three hundred and eighty-five in June. And right at that exact euphoric peak, the global index provider MSCI came out and said... yeah, we&#x27;re still not upgrading South Korea to &quot;developed market&quot; status. Earliest shot now is 2029.</p>
+<p><b>BEN:</b> [laughs] You triple the stock market and Wall Street still leaves you in the kids&#x27; section?</p>
+<p><b>NORA:</b> And then November hit. Global AI chip stocks tanked. By November twenty-fifth, the KOSPI crashed to four thousand, six hundred and ninety-seven—down nearly fifty percent from its peak.</p>
+<p><b>BEN:</b> So the president hit KOSPI five thousand... both coming and going.</p>
+<p><b>NORA:</b> Literally on the escalator up and the trapdoor down. It&#x27;s bounced back above five thousand this week, for whatever that&#x27;s worth.</p>
+<p><b>BEN:</b> Okay, stock bubbles pop. Is anything underneath actually changing, or is this just the same chaebol movie with shinier graphics?</p>
+<p><b>NORA:</b> Here&#x27;s the part that actually might change Korea for good. Lee Jae-myung&#x27;s government rewrote Korea&#x27;s Commercial Act three times in nine months. One: company directors now owe a legal duty to all shareholders, not just an abstract &quot;company.&quot; Two: big listed firms have to allow cumulative voting, so minority shareholders can pool votes to put their own people on the board. Three: when companies buy back their own treasury shares, they now have to cancel them—no more hoarding them in a drawer as a secret family voting shield.</p>
+<p><b>BEN:</b> Wait—did the chaebol just roll over and take that?</p>
+<p><b>NORA:</b> Samsung&#x27;s shareholders voted to adopt cumulative voting in March... and at the exact same meeting, quietly changed directors&#x27; terms from &quot;three years&quot; to &quot;not more than three years.&quot; Which governance watchdogs say lets them stagger elections and defang the whole reform.</p>
+<p><b>BEN:</b> [laughs] Truly, never bet against a chaebol corporate lawyer.</p>
+<p><b>NORA:</b> And Lee Jae-yong himself? The Supreme Court finally cleared him of the 2015 merger fraud charges in July 2025—a full decade after the deal. He&#x27;s executive chairman, yet he&#x27;s still not a registered director on Samsung Electronics&#x27; board. The only big-four boss sitting off his own board.</p>
+<p><b>BEN:</b> All the steering wheel, none of the legal liability.</p>
+<p><b>NORA:</b> Though give the family credit on PR: while Lee Jae-yong stays off the board and swears he won&#x27;t hand control to his kids, his American-born son gave up his U.S. citizenship last year, so he could serve as a Korean Navy officer instead of skipping military service. In a country that&#x27;s furious about rich kids dodging the draft, that went down very well.</p>
+<p><b>BEN:</b> Okay, fair play to the kid—that&#x27;s a tough one to be cynical about.</p>
+<p><b>NORA:</b> Meanwhile, the family just finished paying off the twelve-trillion-won inheritance tax from Lee Kun-hee&#x27;s estate—roughly eight to ten billion dollars, paid over five years, plus donating twenty-three thousand artworks to the public, including Picassos, Monets, and Korean national treasures.</p>
+<p><b>BEN:</b> Not a bad consolation prize for the taxpayers.</p>
+<p><b>NORA:</b> And right after that wrapped up this spring, Lee&#x27;s mother started transferring trillions of won in remaining Samsung shares to him. Conveniently, Samsung also just paid a monster quarterly dividend—giving Lee Jae-yong personally around four hundred and fifty billion won before tax, over three hundred million dollars, from a single quarter. Enough to make a serious dent in the new gift tax.</p>
+<p><b>BEN:</b> Everything in that family runs like Swiss clockwork.</p>
+<p><b>NORA:</b> And outside semiconductors, 2026 hasn&#x27;t been any quieter. Take Hyundai: in September 2025, U.S. immigration agents raided the Hyundai and LG battery plant site in Georgia, detaining about four hundred and seventy-five people—over three hundred of them Korean workers. Seoul sent a charter jet to bring them home. Nobody was ever charged, and over three hundred workers are now pursuing legal claims against U.S. agencies. Yet two weeks after the raid, Hyundai pledged billions more to Georgia anyway.</p>
+<p><b>BEN:</b> Let me guess—U.S. tariffs?</p>
+<p><b>NORA:</b> U.S. tariffs. Over at Hanwha—remember our bar-fight chairman?—the defense boom just vaulted them into Korea&#x27;s top five conglomerates for the first time. They bought a shipyard in Philadelphia, and this October won the first U.S. Navy warship order ever handed to a Korean firm.</p>
+<p><b>BEN:</b> From bar brawl to building ships for the U.S. Navy. What a character arc.</p>
+<p><b>NORA:</b> And poor Lotte? Five straight years of chemical losses meant that for about two years, they literally had Lotte World Tower pledged as collateral for their chemical unit&#x27;s bonds.</p>
+<p><b>BEN:</b> They pawned the skyscraper named after the sad German novel?!</p>
+<p><b>NORA:</b> [laughs] Just got it out of hock this November after paying the bonds down.</p>
+<p><b>BEN:</b> Okay, zoom all the way out for me. After the bribes, the nuts, the bonuses, the bailouts—how do regular Koreans actually feel about these families?</p>
+<p><b>NORA:</b> That&#x27;s the contradiction that makes Korea fascinating. In surveys, roughly two-thirds of Koreans—and three-quarters of people in their twenties and thirties—view the chaebol negatively. Their biggest TV hits cast them as monsters. Reborn Rich, about a murdered secretary reincarnated as the youngest grandson of a thinly veiled Samsung, was the highest-rated miniseries in Korea in 2022.</p>
+<p><b>BEN:</b> So everybody hates them.</p>
+<p><b>NORA:</b> Except two-thirds backed pardoning the Samsung heir. And most young graduates still desperately want a chaebol job.</p>
+<p><b>BEN:</b> It&#x27;s the billionaire version of hating the casino while still lining up at the blackjack table.</p>
+<p><b>NORA:</b> [laughs] Exactly. Because both halves of the story are true at the same time. The chaebol are a huge reason South Korea went from war-torn poverty to exporting over seven hundred billion dollars of goods last year. And they&#x27;re also why an absurd amount of power still sits inside a handful of family trees.</p>
+<p><b>BEN:</b> Think the balance is finally tipping?</p>
+<p><b>NORA:</b> Slowly. Minority shareholders have real laws now. Unions have actual teeth. Factory and chip workers are collecting bonuses that would make a Wall Street managing director blush. And the families are having to answer to other people, more than they ever have.</p>
+<p><b>BEN:</b> Emphasis on slowly.</p>
+<p><b>NORA:</b> Definitely slowly. You know, I keep coming back to Chung Ju-yung and his cows. One cow stolen at the start, paid back a thousand and one times over—with CNN rolling live. That kind of is the chaebol bargain, isn&#x27;t it? Take something messy at the beginning, then return it with a spectacle so huge nobody knows whether to clap or complain.</p>
+<p><b>BEN:</b> Honestly, it&#x27;s a hell of a closing image.</p>
+<p><b>NORA:</b> Just one little footnote, though. Reportedly, a lot of those cows didn&#x27;t survive their first winter in North Korea.</p>
+<p><b>BEN:</b> [pause] Nora. Why would you end on dead cows?</p>
+<p><b>NORA:</b> [laughs] Welcome to the rabbit hole. Thanks for listening to Rabbit Holes.</p>
+<p><b>BEN:</b> See you next time.</p>]]></content:encoded>
+      <enclosure url="https://binarybuccaneer.github.io/rabbit-holes-1b34c8/episodes/02%20Wealth%20clans.mp3" length="42798215" type="audio/mpeg"/>
+      <itunes:duration>2675</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://binarybuccaneer.github.io/rabbit-holes-1b34c8/episodes/02%20Wealth%20clans.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://binarybuccaneer.github.io/rabbit-holes-1b34c8/episodes/02%20Wealth%20clans.srt" type="application/srt" language="en"/>
+    </item>
     <item>
       <title>The butcher who became a baronet</title>
       <guid isPermaLink="false">eda66d5c-78f1-5bcf-a4e4-df8ab0bc21d6</guid>

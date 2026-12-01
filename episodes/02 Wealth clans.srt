@@ -1,0 +1,2631 @@
+1
+00:00:00,000 --> 00:00:06,640
+Nora: Picture June 1998. Panmunjom. The truce village sitting right on the border between North
+
+2
+00:00:06,720 --> 00:00:12,000
+Nora: and South Korea. Probably the most heavily fortified strip of land on Earth.
+
+3
+00:00:12,000 --> 00:00:17,120
+Ben: Razor wire, landmines, soldiers staring at each other with binoculars.
+
+4
+00:00:17,360 --> 00:00:18,080
+Ben: Got it.
+
+5
+00:00:18,080 --> 00:00:21,920
+Nora: Now picture a convoy of trucks rolling straight toward it.
+
+6
+00:00:22,160 --> 00:00:24,400
+Nora: And packed into the back of those trucks...
+
+7
+00:00:24,520 --> 00:00:26,520
+Nora: are five hundred cows.
+
+8
+00:00:26,784 --> 00:00:28,240
+Ben: Tactical cows?
+
+9
+00:00:28,240 --> 00:00:33,360
+Nora: Korean beef cattle. And riding out front is an eighty-two-year-old man who is about
+
+10
+00:00:33,400 --> 00:00:35,520
+Nora: to cross into the North at Panmunjom.
+
+11
+00:00:36,000 --> 00:00:41,360
+Nora: With official permission. Which, for a South Korean civilian, is almost unheard of.
+
+12
+00:00:41,920 --> 00:00:44,640
+Nora: CNN is carrying the whole thing live.
+
+13
+00:00:44,640 --> 00:00:46,560
+Ben: Who has the pull to just...
+
+14
+00:00:46,720 --> 00:00:49,520
+Ben: roll five hundred cows through a minefield?
+
+15
+00:00:49,520 --> 00:00:52,040
+Nora: Chung Ju-yung. The founder of Hyundai.
+
+16
+00:00:52,240 --> 00:00:55,760
+Nora: And the whole stunt is basically a sixty-year-old I.O.U.
+
+17
+00:00:55,920 --> 00:00:57,920
+Nora: for one specific cow.
+
+18
+00:00:58,800 --> 00:00:59,840
+Ben: One cow?
+
+19
+00:00:59,840 --> 00:01:03,840
+Nora: Back in the nineteen-thirties, he's a poor farmer's kid in a village that's now
+
+20
+00:01:03,920 --> 00:01:08,160
+Nora: in North Korea. Keeps trying to run away to the city; his dad keeps
+
+21
+00:01:08,240 --> 00:01:10,400
+Nora: tracking him down and hauling him back.
+
+22
+00:01:10,640 --> 00:01:14,640
+Nora: On his final escape, he grabs the cash his father just got from selling
+
+23
+00:01:14,680 --> 00:01:18,640
+Nora: the family cow—about seventy won—and heads for Seoul.
+
+24
+00:01:18,640 --> 00:01:21,600
+Ben: So he robbed his own dad's cow fund.
+
+25
+00:01:21,554 --> 00:01:24,674
+Nora: And sixty years later, he settles the tab.
+
+26
+00:01:24,794 --> 00:01:29,314
+Nora: Five hundred cattle in June, then another five hundred and one in October.
+
+27
+00:01:29,314 --> 00:01:31,954
+Ben: Wait—why the odd one at the end?
+
+28
+00:01:31,954 --> 00:01:35,314
+Nora: One thousand and one cows for the one he stole.
+
+29
+00:01:35,354 --> 00:01:38,114
+Nora: A thousand-to-one return, plus a spare.
+
+30
+00:01:38,914 --> 00:01:42,274
+Ben: Honestly, solid interest rate. No notes.
+
+31
+00:01:42,274 --> 00:01:46,754
+Nora: Then he walks back south to one of the biggest business empires in Asia.
+
+32
+00:01:46,914 --> 00:01:48,194
+Nora: Heartwarming, right?
+
+33
+00:01:48,194 --> 00:01:50,354
+Ben: I'm tearing up a little, yeah.
+
+34
+00:01:50,354 --> 00:01:55,794
+Nora: Two years later, his sons were waving rival executive orders in each other's faces—both
+
+35
+00:01:55,954 --> 00:01:59,794
+Nora: signed by him—in an all-out war to carve up the company.
+
+36
+00:02:00,514 --> 00:02:02,754
+Ben: Ah. There's the catch.
+
+37
+00:02:02,754 --> 00:02:06,114
+Nora: And right there, you've basically got the whole episode.
+
+38
+00:02:06,114 --> 00:02:08,594
+Ben: Welcome to Rabbit Holes. I'm Ben.
+
+39
+00:02:08,549 --> 00:02:14,869
+Nora: And I'm Nora. Today, we are going down South Korea's biggest, weirdest, richest rabbit
+
+40
+00:02:14,949 --> 00:02:16,709
+Nora: hole: the chaebol.
+
+41
+00:02:16,709 --> 00:02:21,829
+Ben: A word I have definitely nodded along to in articles while privately having no
+
+42
+00:02:21,909 --> 00:02:23,429
+Ben: idea what it means.
+
+43
+00:02:23,429 --> 00:02:29,589
+Nora: Literally? It's written with the same two Chinese characters as the Japanese word zaibatsu.
+
+44
+00:02:29,669 --> 00:02:31,349
+Nora: "Wealth" and "clan".
+
+45
+00:02:31,349 --> 00:02:37,349
+Ben: "Wealth clan." Sounds like either a medieval crime syndicate or a really pretentious synth
+
+46
+00:02:37,429 --> 00:02:37,989
+Ben: band.
+
+47
+00:02:38,789 --> 00:02:40,869
+Nora: Closer to the first one, honestly.
+
+48
+00:02:40,949 --> 00:02:45,269
+Nora: These are South Korea's giant, family-controlled conglomerates.
+
+49
+00:02:45,349 --> 00:02:50,549
+Nora: Samsung, Hyundai, SK, LG, Lotte, Hanwha.
+
+50
+00:02:50,669 --> 00:02:56,509
+Nora: Each one isn't just a company—it's a sprawling constellation of dozens, sometimes over a
+
+51
+00:02:56,549 --> 00:03:00,829
+Nora: hundred companies, with one founding family sitting at the controls.
+
+52
+00:03:00,829 --> 00:03:02,509
+Ben: Give me a sense of scale.
+
+53
+00:03:02,549 --> 00:03:03,829
+Ben: How big are we talking?
+
+54
+00:03:03,829 --> 00:03:09,349
+Nora: In 2024, Samsung Group's total sales were equal to about thirteen percent of South
+
+55
+00:03:09,429 --> 00:03:15,189
+Nora: Korea's entire GDP. Add up the top five groups, and their sales equal roughly
+
+56
+00:03:15,309 --> 00:03:17,149
+Nora: forty percent of GDP.
+
+57
+00:03:17,149 --> 00:03:21,509
+Ben: Hang on—sales aren't GDP. That's apples and oranges.
+
+58
+00:03:21,509 --> 00:03:26,029
+Nora: Thank you for saving us from ten angry emails from economics PhDs.
+
+59
+00:03:26,069 --> 00:03:30,589
+Nora: Yes, it's a comparison of scale, not a strict GDP share.
+
+60
+00:03:30,629 --> 00:03:32,429
+Nora: Want an even cleaner stat?
+
+61
+00:03:32,469 --> 00:03:39,029
+Nora: Earlier this year, just two companies—Samsung Electronics and SK Hynix—made up more than half
+
+62
+00:03:39,069 --> 00:03:41,589
+Nora: of the entire Korean stock market.
+
+63
+00:03:41,589 --> 00:03:44,989
+Ben: Half the stock market. Two companies.
+
+64
+00:03:45,029 --> 00:03:49,109
+Ben: If one of their CEOs sneezes, does the whole country catch a cold?
+
+65
+00:03:49,068 --> 00:03:53,508
+Nora: Pretty much. And their reach into ordinary life is wild.
+
+66
+00:03:53,788 --> 00:03:57,788
+Nora: If you lived in Seoul, you could be born in a Samsung hospital, live
+
+67
+00:03:57,868 --> 00:04:02,908
+Nora: in an apartment built by Samsung, insure your life with Samsung Life, and spend
+
+68
+00:04:03,028 --> 00:04:08,668
+Nora: your Saturday at a Samsung theme park—which, for years, kind of secretly controlled the
+
+69
+00:04:08,868 --> 00:04:10,748
+Nora: entire Samsung empire.
+
+70
+00:04:10,748 --> 00:04:14,748
+Ben: Hold everything. A theme park controlled Samsung?
+
+71
+00:04:14,748 --> 00:04:15,788
+Nora: We'll get there.
+
+72
+00:04:15,788 --> 00:04:19,788
+Ben: You can't drop "rollercoaster holding company" and just keep walking!
+
+73
+00:04:19,788 --> 00:04:24,988
+Nora: Watch me. Because first we need to see how these families got this huge,
+
+74
+00:04:25,068 --> 00:04:30,188
+Nora: how they boss around trillion-dollar companies while barely owning any stock in them, the
+
+75
+00:04:30,268 --> 00:04:36,668
+Nora: Succession-level family blood feuds, what it's actually like to work inside the machine—and then
+
+76
+00:04:37,068 --> 00:04:40,388
+Nora: the completely unhinged year they've just had.
+
+77
+00:04:40,668 --> 00:04:43,788
+Nora: Because 2026 for the chaebol has been...
+
+78
+00:04:43,828 --> 00:04:45,628
+Nora: genuinely deranged.
+
+79
+00:04:45,628 --> 00:04:48,908
+Ben: Okay, buckle me in. Where do we start?
+
+80
+00:04:48,908 --> 00:04:53,068
+Nora: Rewind to 1960. South Korea is devastated.
+
+81
+00:04:53,468 --> 00:04:58,028
+Nora: The Korean War has flattened the country, and per person it's about as poor
+
+82
+00:04:58,108 --> 00:05:00,828
+Nora: as Ghana, depending which data series you pull.
+
+83
+00:05:00,828 --> 00:05:03,468
+Ben: Wait—was Samsung even around yet?
+
+84
+00:05:03,468 --> 00:05:08,828
+Nora: Already twenty-two years old. Started in 1938 in the city of Daegu as a
+
+85
+00:05:08,908 --> 00:05:13,548
+Nora: tiny trading shop selling dried fish, fruit, vegetables, and noodles.
+
+86
+00:05:14,028 --> 00:05:16,988
+Nora: Founded by a twenty-eight-year-old named Lee Byung-chul.
+
+87
+00:05:17,468 --> 00:05:20,028
+Nora: And "Samsung" means "three stars."
+
+88
+00:05:20,028 --> 00:05:24,508
+Ben: From dried fish and noodles to the silicon brain inside my laptop.
+
+89
+00:05:25,068 --> 00:05:26,188
+Ben: Hell of a pivot.
+
+90
+00:05:26,139 --> 00:05:28,779
+Nora: With some very shady detours.
+
+91
+00:05:29,339 --> 00:05:34,619
+Nora: By the late fifties, Lee is reportedly the richest man in Korea—and, as one
+
+92
+00:05:34,699 --> 00:05:38,379
+Nora: historian put it, a walking symbol of corruption.
+
+93
+00:05:38,379 --> 00:05:41,179
+Ben: Usually those two titles travel together.
+
+94
+00:05:41,179 --> 00:05:47,579
+Nora: Then comes May 1961. A general named Park Chung-hee seizes power in a military
+
+95
+00:05:47,659 --> 00:05:52,299
+Nora: coup. One of the junta's very first moves is publishing a list of "corrupt
+
+96
+00:05:52,459 --> 00:05:55,699
+Nora: businessmen" and throwing big tycoons in jail.
+
+97
+00:05:55,979 --> 00:05:58,139
+Nora: Guess whose name is right at the top?
+
+98
+00:05:58,139 --> 00:05:59,899
+Ben: The dried-fish baron.
+
+99
+00:05:59,899 --> 00:06:05,339
+Nora: Mister Three Stars himself. Who conveniently happens to be in Tokyo when the soldiers
+
+100
+00:06:05,419 --> 00:06:06,259
+Nora: start knocking.
+
+101
+00:06:07,259 --> 00:06:12,059
+Ben: Smart man. Stay in Tokyo, order some ramen, wait it out.
+
+102
+00:06:12,059 --> 00:06:14,019
+Nora: That's what a normal person would do.
+
+103
+00:06:14,299 --> 00:06:18,939
+Nora: Instead, he flies straight back to Seoul, sits down with the general, and within
+
+104
+00:06:19,099 --> 00:06:23,419
+Nora: days... every single jailed businessman walks free.
+
+105
+00:06:23,419 --> 00:06:26,139
+Ben: What on earth did he say in that room?
+
+106
+00:06:26,139 --> 00:06:28,379
+Nora: It was a classic Faustian bargain.
+
+107
+00:06:28,859 --> 00:06:33,819
+Nora: Park forgives their past sins, and in return, they build the exact industries the
+
+108
+00:06:33,979 --> 00:06:39,979
+Nora: country needs. The general gets his industrial miracle; the tycoons get cheap state-backed credit
+
+109
+00:06:40,019 --> 00:06:44,859
+Nora: and protection. And Lee doesn't just get off the hook—he becomes the first head
+
+110
+00:06:44,939 --> 00:06:47,019
+Nora: of Korea's big-business lobby.
+
+111
+00:06:47,019 --> 00:06:52,299
+Ben: So the military dictatorship and the billionaires just shook hands and went into business
+
+112
+00:06:52,379 --> 00:06:53,019
+Ben: together.
+
+113
+00:06:52,970 --> 00:06:55,610
+Nora: With one terrifying board member.
+
+114
+00:06:55,930 --> 00:07:01,690
+Nora: Starting in 1965, Park personally chaired a monthly export-promotion meeting.
+
+115
+00:07:02,250 --> 00:07:07,530
+Nora: Cabinet ministers, the central bank governor, and the chaebol bosses, all sitting in one
+
+116
+00:07:07,610 --> 00:07:12,490
+Nora: room every single month while the dictator checked if they'd hit their export targets.
+
+117
+00:07:13,050 --> 00:07:17,930
+Nora: He did that every month until he was assassinated in 1979.
+
+118
+00:07:17,930 --> 00:07:21,130
+Ben: Imagine that as your monthly performance review.
+
+119
+00:07:21,450 --> 00:07:25,850
+Ben: No "let's circle back next quarter" when the guy across the table runs the
+
+120
+00:07:25,930 --> 00:07:27,050
+Ben: secret police.
+
+121
+00:07:28,010 --> 00:07:33,530
+Nora: Hit your targets, though, and you got policy loans at interest rates below inflation—literally
+
+122
+00:07:33,770 --> 00:07:39,770
+Nora: free money. And in 1972, when these companies were choking on private debt, Park
+
+123
+00:07:39,850 --> 00:07:42,890
+Nora: just signed an emergency decree freezing the loans.
+
+124
+00:07:43,450 --> 00:07:47,690
+Nora: Ordinary savers basically got forced to bail out the conglomerates.
+
+125
+00:07:47,690 --> 00:07:54,330
+Ben: Incredible. Heads the tycoons win, tails your grandma's savings account loses.
+
+126
+00:07:54,330 --> 00:07:56,410
+Nora: And it wasn't all smooth sailing.
+
+127
+00:07:56,890 --> 00:08:04,650
+Nora: In 1966, a Samsung fertilizer plant got caught smuggling tons of saccharin—the artificial sweetener—disguised
+
+128
+00:08:04,730 --> 00:08:06,330
+Nora: as construction material.
+
+129
+00:08:06,330 --> 00:08:09,930
+Ben: Smuggling fake sugar? In cement bags?
+
+130
+00:08:09,930 --> 00:08:12,410
+Nora: It blew up into a massive scandal.
+
+131
+00:08:13,050 --> 00:08:19,210
+Nora: So massive that inside the National Assembly, an opposition lawmaker—a former street-gang boss named
+
+132
+00:08:19,290 --> 00:08:25,130
+Nora: Kim Du-han—walked up and hurled a can of actual human excrement at the cabinet
+
+133
+00:08:25,210 --> 00:08:25,930
+Nora: ministers.
+
+134
+00:08:26,610 --> 00:08:28,410
+Ben: Wait—in parliament?!
+
+135
+00:08:28,410 --> 00:08:33,370
+Nora: Right on the floor. Some accounts say he yelled something like, "Eat this saccharin!"
+
+136
+00:08:33,370 --> 00:08:38,410
+Ben: You know, say what you will about Korean politics, nobody ever accuses them of
+
+137
+00:08:38,490 --> 00:08:39,530
+Ben: being subtle.
+
+138
+00:08:39,497 --> 00:08:44,537
+Nora: Lee Byung-chul ended up "donating" the fertilizer plant to the state and stepping back
+
+139
+00:08:44,617 --> 00:08:49,417
+Nora: for a while—which, in chaebol terms, is practically the electric chair.
+
+140
+00:08:49,417 --> 00:08:52,217
+Ben: Okay, where's our cow guy in all of this?
+
+141
+00:08:52,217 --> 00:08:55,097
+Nora: Chung Ju-yung is out here speed-running capitalism.
+
+142
+00:08:55,577 --> 00:09:00,937
+Nora: Dock worker, rice delivery boy, rice-shop owner, auto garage, construction company.
+
+143
+00:09:01,577 --> 00:09:07,337
+Nora: Then in 1971, he decides Hyundai is going to build massive ocean-going ships.
+
+144
+00:09:07,897 --> 00:09:12,777
+Nora: Small catch: he has no shipyard, no ships, and has never built a boat
+
+145
+00:09:12,857 --> 00:09:13,977
+Nora: in his life.
+
+146
+00:09:13,977 --> 00:09:15,097
+Ben: Minor details.
+
+147
+00:09:15,097 --> 00:09:18,377
+Nora: So he flies to London to beg for foreign loans.
+
+148
+00:09:18,617 --> 00:09:24,137
+Nora: The story—as he loved telling it—is that he pulls a Korean five-hundred-won banknote out
+
+149
+00:09:24,177 --> 00:09:28,457
+Nora: of his pocket. On the back is an engraving of a turtle ship, an
+
+150
+00:09:28,537 --> 00:09:31,497
+Nora: armored Korean warship from the fifteen-nineties.
+
+151
+00:09:31,537 --> 00:09:36,697
+Nora: And he tells the British: look, we were building ironclad warships centuries before you
+
+152
+00:09:36,777 --> 00:09:37,577
+Nora: guys were.
+
+153
+00:09:37,577 --> 00:09:41,337
+Ben: No way a banker actually fell for a banknote pitch.
+
+154
+00:09:41,337 --> 00:09:47,257
+Nora: According to him, the British shipping adviser loved the chutzpah, and Barclays said fine—get
+
+155
+00:09:47,337 --> 00:09:52,657
+Nora: a real customer first. So Chung tracks down a Greek shipping magnate and talks
+
+156
+00:09:52,697 --> 00:09:57,497
+Nora: him into ordering two giant oil tankers from a shipyard that is currently an
+
+157
+00:09:57,657 --> 00:09:58,537
+Nora: empty beach.
+
+158
+00:09:59,537 --> 00:10:03,337
+Ben: That's not entrepreneurship, that's a Jedi mind trick.
+
+159
+00:10:03,337 --> 00:10:08,297
+Nora: And then he builds the shipyard and the tankers at the exact same time.
+
+160
+00:10:08,617 --> 00:10:13,737
+Nora: Now, quick caveat: most of the snappy dialogue there comes from Chung's own memoir,
+
+161
+00:10:13,817 --> 00:10:16,057
+Nora: and humility was not his brand.
+
+162
+00:10:16,537 --> 00:10:20,297
+Nora: But the shipyard in Ulsan is very real, and it grew into one of
+
+163
+00:10:20,337 --> 00:10:22,057
+Nora: the largest on Earth.
+
+164
+00:10:22,057 --> 00:10:25,617
+Ben: Please tell me at least one founder started normally.
+
+165
+00:10:25,897 --> 00:10:29,097
+Ben: No stolen cows, no parliamentary poop.
+
+166
+00:10:30,348 --> 00:10:36,748
+Nora: Fine, let's do Lotte. Shin Kyuk-ho leaves for Japan in 1941 with eighty yen
+
+167
+00:10:36,828 --> 00:10:42,028
+Nora: in his pocket. Delivers milk and newspapers, goes to night school for chemistry, and
+
+168
+00:10:42,188 --> 00:10:44,908
+Nora: after the war starts making chewing gum in Tokyo.
+
+169
+00:10:45,388 --> 00:10:50,348
+Nora: And he names his gum company after Charlotte—the heroine of Goethe's tragic novel, The
+
+170
+00:10:50,508 --> 00:10:52,348
+Nora: Sorrows of Young Werther.
+
+171
+00:10:52,348 --> 00:10:57,068
+Ben: Wait. Isn't that the famous German novel about suicidal heartbreak?
+
+172
+00:10:57,068 --> 00:11:02,428
+Nora: Doomed love, total despair, and he thought: yes, minty fresh!
+
+173
+00:11:02,988 --> 00:11:06,988
+Nora: Today, Lotte owns the tallest skyscraper in South Korea.
+
+174
+00:11:06,988 --> 00:11:13,148
+Ben: So Korea's tallest tower is technically named after an eighteenth-century literary crush.
+
+175
+00:11:13,148 --> 00:11:18,668
+Nora: And LG? Started in 1947 with a jar of face cream called Lucky Cream.
+
+176
+00:11:19,068 --> 00:11:23,068
+Nora: That's the L. The G was Goldstar, their electronics arm.
+
+177
+00:11:23,068 --> 00:11:27,228
+Ben: Lucky Goldstar. Sounds like a slot machine in Macau.
+
+178
+00:11:27,228 --> 00:11:30,908
+Nora: Put it all together and the model worked—absurdly well.
+
+179
+00:11:31,468 --> 00:11:37,468
+Nora: South Korea went from postwar rubble to an industrial superpower in one human lifetime.
+
+180
+00:11:37,788 --> 00:11:40,508
+Nora: Except there was a ticking bomb underneath it.
+
+181
+00:11:41,068 --> 00:11:46,348
+Nora: The chaebol grew on mountains of borrowed cash, assuming the government would never, ever
+
+182
+00:11:46,508 --> 00:11:47,628
+Nora: let them go under.
+
+183
+00:11:47,628 --> 00:11:49,788
+Ben: Classic too-big-to-fail.
+
+184
+00:11:49,788 --> 00:11:54,508
+Nora: Until 1997, when the Asian financial crisis detonated.
+
+185
+00:11:54,588 --> 00:11:56,948
+Nora: Hanbo Steel went bust in January.
+
+186
+00:11:57,148 --> 00:12:04,428
+Nora: Kia collapsed in July. By December, South Korea was taking a fifty-seven-billion-dollar emergency rescue
+
+187
+00:12:04,508 --> 00:12:05,708
+Nora: from the IMF.
+
+188
+00:12:05,708 --> 00:12:07,388
+Ben: And who took the hardest fall?
+
+189
+00:12:07,353 --> 00:12:12,073
+Nora: Daewoo. The number-two conglomerate in the entire country.
+
+190
+00:12:12,153 --> 00:12:17,913
+Nora: Its founder, Kim Woo-choong, had written a mega-bestselling memoir called It's a Big World
+
+191
+00:12:17,953 --> 00:12:19,513
+Nora: and There's Lots to Be Done.
+
+192
+00:12:20,473 --> 00:12:23,673
+Ben: Oh, I can already feel the irony coming.
+
+193
+00:12:23,673 --> 00:12:30,153
+Nora: In 1999, Daewoo implodes under at least fifty billion dollars in debt.
+
+194
+00:12:30,313 --> 00:12:32,633
+Nora: Kim heads abroad on a business trip...
+
+195
+00:12:32,873 --> 00:12:35,033
+Nora: and just forgets to fly home.
+
+196
+00:12:35,033 --> 00:12:38,393
+Ben: Hey, he warned everybody! It's a big world!
+
+197
+00:12:39,353 --> 00:12:44,313
+Nora: Spent almost six years on the run, mostly chilling in France while laid-off Daewoo
+
+198
+00:12:44,513 --> 00:12:47,273
+Nora: workers pasted "Wanted" posters of him around Seoul.
+
+199
+00:12:47,913 --> 00:12:53,033
+Nora: He finally flies back in 2005, gets cuffed at the airport, and gets sentenced
+
+200
+00:12:53,113 --> 00:12:55,033
+Nora: to ten years in prison.
+
+201
+00:12:55,033 --> 00:13:00,953
+Ben: Ten years! Okay, finally, somebody actually faces the music.
+
+202
+00:13:00,953 --> 00:13:04,633
+Nora: Until he got a presidential pardon about a year and a half later.
+
+203
+00:13:05,713 --> 00:13:07,033
+Ben: Of course he did.
+
+204
+00:13:07,033 --> 00:13:11,833
+Nora: Get used to that. Pardons are practically a loyalty program here.
+
+205
+00:13:11,913 --> 00:13:16,073
+Nora: One last detail from the 1997 wreckage, because it's going to blow up the
+
+206
+00:13:16,153 --> 00:13:21,353
+Nora: plot later: the government forced the surviving chaebol to swap divisions.
+
+207
+00:13:21,433 --> 00:13:25,553
+Nora: LG's memory-chip arm got shoved into Hyundai's chip company.
+
+208
+00:13:25,593 --> 00:13:28,153
+Nora: That mashup was renamed Hynix.
+
+209
+00:13:28,233 --> 00:13:31,033
+Nora: And in 2012, SK Group bought it.
+
+210
+00:13:31,033 --> 00:13:34,713
+Ben: Why do I feel like you just set a Chekhov's gun on the table?
+
+211
+00:13:34,681 --> 00:13:40,441
+Nora: Because in 2026, that cast-off chip company steals the entire show.
+
+212
+00:13:40,761 --> 00:13:42,761
+Nora: Bookmark the word Hynix.
+
+213
+00:13:42,761 --> 00:13:46,681
+Ben: Bookmarked. Now—you owe me an amusement park.
+
+214
+00:13:46,681 --> 00:13:51,001
+Nora: Right. Meet Samsung's current executive chairman, Lee Jae-yong.
+
+215
+00:13:51,241 --> 00:13:52,921
+Nora: Grandson of the dried-fish guy.
+
+216
+00:13:53,481 --> 00:13:59,041
+Nora: Take a wild guess: what percentage of Samsung Electronics does he personally own?
+
+217
+00:13:59,041 --> 00:14:02,201
+Ben: It's his family's crown jewel, so...
+
+218
+00:14:02,281 --> 00:14:04,361
+Ben: thirty percent? Twenty-five?
+
+219
+00:14:04,361 --> 00:14:06,601
+Nora: About one point seven percent.
+
+220
+00:14:06,601 --> 00:14:10,121
+Ben: Wait—one point seven?! Not seventeen?
+
+221
+00:14:10,121 --> 00:14:13,241
+Nora: One point seven. And that's completely standard.
+
+222
+00:14:13,721 --> 00:14:19,201
+Nora: Across Korea's big conglomerates, the owning families directly hold less than four percent of
+
+223
+00:14:19,241 --> 00:14:20,921
+Nora: their companies, on average.
+
+224
+00:14:20,921 --> 00:14:25,721
+Ben: Okay, math check. How do you rule an empire with less than two percent
+
+225
+00:14:25,761 --> 00:14:26,841
+Ben: of the shares?
+
+226
+00:14:26,841 --> 00:14:29,481
+Nora: Chains of companies owning other companies.
+
+227
+00:14:29,801 --> 00:14:35,001
+Nora: Lee Jae-yong owns roughly twenty-two percent of Samsung C and T, a construction and
+
+228
+00:14:35,081 --> 00:14:40,521
+Nora: trading arm. Samsung C and T owns about nineteen percent of Samsung Life, the
+
+229
+00:14:40,601 --> 00:14:46,681
+Nora: giant insurer. Samsung Life owns about eight and a half percent of Samsung Electronics.
+
+230
+00:14:47,001 --> 00:14:52,441
+Nora: Stack the family's personal shares, the affiliate stakes, and the family foundations together, and
+
+231
+00:14:52,521 --> 00:14:57,401
+Nora: suddenly the family controls a massive voting bloc without paying for it.
+
+232
+00:14:57,401 --> 00:15:02,361
+Ben: Like Russian nesting dolls, except the tiniest doll at the very top gets to
+
+233
+00:15:02,521 --> 00:15:03,561
+Ben: drive the tank.
+
+234
+00:15:04,323 --> 00:15:09,523
+Nora: Exactly. And for years, the crucial doll sitting near the top of Samsung's chain
+
+235
+00:15:09,843 --> 00:15:13,603
+Nora: was a theme park company: Samsung Everland.
+
+236
+00:15:13,683 --> 00:15:19,443
+Nora: In 1996, Everland sold convertible bonds super cheaply to young Lee Jae-yong and his
+
+237
+00:15:19,523 --> 00:15:25,683
+Nora: sisters. Those bonds turned into shares, and boom—he was Everland's biggest owner.
+
+238
+00:15:25,683 --> 00:15:30,963
+Ben: So he basically won control of one of the world's biggest tech empires through
+
+239
+00:15:31,083 --> 00:15:32,563
+Ben: a rollercoaster park.
+
+240
+00:15:32,563 --> 00:15:37,843
+Nora: Bloomberg literally ran the headline: "The Amusement Park That Controls Samsung."
+
+241
+00:15:38,723 --> 00:15:43,043
+Ben: That sounds like an episode of Scooby-Doo written by the Financial Times.
+
+242
+00:15:43,043 --> 00:15:49,283
+Nora: Then in 2015, the theme park company—by then renamed—merged with Samsung C and T
+
+243
+00:15:49,363 --> 00:15:54,350
+Nora: on terms critics said wildly favored Lee Jae-yong over regular investors.
+
+244
+00:15:54,376 --> 00:15:57,736
+Nora: An American hedge fund, Elliott, tried to block it.
+
+245
+00:15:57,790 --> 00:16:01,923
+Nora: It came down to a shareholder vote, and the decisive "yes" came from the
+
+246
+00:16:02,163 --> 00:16:06,283
+Nora: National Pension Service. Korea's state retirement fund.
+
+247
+00:16:06,283 --> 00:16:10,763
+Ben: Wait—ordinary people's pension money bailed out his succession merger?
+
+248
+00:16:10,763 --> 00:16:15,203
+Nora: It sure did. And the health minister overseeing the pension fund later went to
+
+249
+00:16:15,283 --> 00:16:17,923
+Nora: prison for pressuring them to vote yes.
+
+250
+00:16:17,923 --> 00:16:18,883
+Ben: Yikes.
+
+251
+00:16:18,883 --> 00:16:21,763
+Nora: Oh, we haven't even gotten to the horses yet.
+
+252
+00:16:21,923 --> 00:16:23,923
+Ben: Sorry, horses?
+
+253
+00:16:23,876 --> 00:16:31,716
+Nora: 2016. President Park Geun-hye—yes, the daughter of our 1961 coup general—gets brought down by
+
+254
+00:16:31,796 --> 00:16:36,196
+Nora: a blockbuster scandal involving her secretive confidante, Choi Soon-sil.
+
+255
+00:16:36,516 --> 00:16:42,356
+Nora: Turns out Samsung had been bankrolling Choi's daughter's equestrian career, right down to buying
+
+256
+00:16:42,476 --> 00:16:47,716
+Nora: her prize dressage horses. Korean papers dubbed it "equine bribery."
+
+257
+00:16:48,476 --> 00:16:53,476
+Ben: "Equine bribery." Imagine explaining that charge to your cellmate.
+
+258
+00:16:53,476 --> 00:16:58,116
+Nora: Lee Jae-yong gets convicted in 2017—five years in prison.
+
+259
+00:16:58,196 --> 00:17:01,956
+Nora: Cut and suspended on appeal, so he's out in about a year.
+
+260
+00:17:02,036 --> 00:17:07,396
+Nora: Then the Supreme Court steps in and says, actually, no, the horses definitely count
+
+261
+00:17:07,476 --> 00:17:10,756
+Nora: as bribes. Back to prison in 2021.
+
+262
+00:17:10,836 --> 00:17:14,556
+Nora: Paroled seven months later. And in August 2022?
+
+263
+00:17:14,596 --> 00:17:20,356
+Nora: Presidential pardon. Official reason: to help, quote, "overcome the economic crisis."
+
+264
+00:17:20,356 --> 00:17:23,556
+Ben: Ding, ding, ding. There's the loyalty program.
+
+265
+00:17:23,556 --> 00:17:25,316
+Nora: It runs in the blood.
+
+266
+00:17:25,436 --> 00:17:29,903
+Nora: His dad, Lee Kun-hee, was convicted twice and pardoned twice.
+
+267
+00:17:29,929 --> 00:17:36,916
+Nora: The second time, in 2009, the president issued a special one-man pardon—literally just him—so
+
+268
+00:17:36,996 --> 00:17:40,836
+Nora: he could get back to lobbying the International Olympic Committee to bring the Winter
+
+269
+00:17:40,916 --> 00:17:42,356
+Nora: Olympics to Korea.
+
+270
+00:17:42,356 --> 00:17:44,196
+Ben: Wait... did it work?
+
+271
+00:17:44,196 --> 00:17:46,276
+Nora: PyeongChang, 2018.
+
+272
+00:17:47,529 --> 00:17:51,116
+Ben: Okay, I hate that I'm slightly impressed by the hustle.
+
+273
+00:17:51,116 --> 00:17:58,636
+Nora: SK's chairman? Pardoned in 2015, "for the economy." And my personal hall-of-fame entry: Hanwha.
+
+274
+00:17:58,676 --> 00:18:03,343
+Nora: In 2007, Chairman Kim Seung-youn finds out his son got roughed up in a
+
+275
+00:18:03,369 --> 00:18:06,036
+Nora: Seoul bar fight. Does he call the cops?
+
+276
+00:18:06,116 --> 00:18:11,316
+Nora: No. He rounds up his bodyguards and some local gangsters, abducts the bar workers,
+
+277
+00:18:11,396 --> 00:18:13,916
+Nora: and personally joins in beating them up.
+
+278
+00:18:13,916 --> 00:18:18,116
+Ben: A billionaire chairman went full Liam Neeson over a bar brawl?!
+
+279
+00:18:18,083 --> 00:18:20,523
+Nora: A court found he took part himself.
+
+280
+00:18:20,803 --> 00:18:23,123
+Nora: Sentenced to eighteen months in jail.
+
+281
+00:18:23,443 --> 00:18:28,003
+Nora: Shows up to his appeal in a hospital gown, gets the sentence suspended, and
+
+282
+00:18:28,043 --> 00:18:30,563
+Nora: the very next year? Pardoned.
+
+283
+00:18:30,683 --> 00:18:34,323
+Nora: To, quote, "create jobs and revive the economy."
+
+284
+00:18:34,323 --> 00:18:39,443
+Ben: At this point "revive the economy" is just Korean for "Get Out of Jail
+
+285
+00:18:39,603 --> 00:18:40,323
+Ben: Free."
+
+286
+00:18:40,323 --> 00:18:43,123
+Nora: Here's the wrinkle that messes with your head, though.
+
+287
+00:18:43,203 --> 00:18:48,643
+Nora: When Lee Jae-yong got his pardon in 2022, polls showed roughly two-thirds of South
+
+288
+00:18:48,683 --> 00:18:51,443
+Nora: Koreans actually supported letting him out.
+
+289
+00:18:51,443 --> 00:18:55,683
+Ben: Wait—why? After the horses and the pension fund?
+
+290
+00:18:55,683 --> 00:18:59,763
+Nora: Hang onto that question. It's the beating heart of this whole story.
+
+291
+00:18:59,763 --> 00:19:04,643
+Ben: Fair enough. You also promised me Shakespearean family bloodshed.
+
+292
+00:19:04,643 --> 00:19:05,843
+Nora: Let's go back to Hyundai.
+
+293
+00:19:06,403 --> 00:19:12,323
+Nora: March 2000. Our cow founder, Chung Ju-yung, is eighty-four and failing in health.
+
+294
+00:19:12,963 --> 00:19:16,963
+Nora: Two of his sons are co-chairmen, and they are at each other's throats.
+
+295
+00:19:17,283 --> 00:19:21,003
+Nora: Son number two fires a top ally of son number five.
+
+296
+00:19:21,283 --> 00:19:26,003
+Nora: Son number five's camp immediately cancels the firing and strips son number two of
+
+297
+00:19:26,083 --> 00:19:31,603
+Nora: his title. So son number two pulls out a trump card: an order signed
+
+298
+00:19:31,643 --> 00:19:34,643
+Nora: by their father putting himself back in charge.
+
+299
+00:19:34,643 --> 00:19:36,963
+Ben: Did Dad even know what he was signing?
+
+300
+00:19:36,963 --> 00:19:41,123
+Nora: Two weeks later, the old man drags himself to a management meeting and names
+
+301
+00:19:41,243 --> 00:19:43,283
+Nora: son number five sole chairman.
+
+302
+00:19:44,363 --> 00:19:49,283
+Ben: Classic move—just tell whichever kid is currently in the room that they're your favorite.
+
+303
+00:19:49,251 --> 00:19:52,691
+Nora: Korean papers called it the War of the Princes.
+
+304
+00:19:52,811 --> 00:19:55,491
+Nora: It shattered Hyundai into pieces.
+
+305
+00:19:55,571 --> 00:20:00,291
+Nora: Son two walked off with the car business—that's today's Hyundai Motor Group, now run
+
+306
+00:20:00,371 --> 00:20:03,731
+Nora: by his son. Son six got the shipyards.
+
+307
+00:20:03,851 --> 00:20:09,171
+Nora: Son five kept the rump group, including the North Korea business—and his chapter turns
+
+308
+00:20:09,211 --> 00:20:16,131
+Nora: genuinely tragic. In 2003, facing indictment over secret cash payments to North Korea, he
+
+309
+00:20:16,211 --> 00:20:17,251
+Nora: took his own life.
+
+310
+00:20:18,211 --> 00:20:20,451
+Ben: God. That's bleak.
+
+311
+00:20:20,451 --> 00:20:26,131
+Nora: It really is. When the family business is the inheritance, every succession turns into
+
+312
+00:20:26,291 --> 00:20:29,571
+Nora: civil war. Take Lotte in 2015.
+
+313
+00:20:29,651 --> 00:20:34,691
+Nora: The older brother and their ninety-two-year-old founder-father try to kick the younger brother off
+
+314
+00:20:34,771 --> 00:20:37,451
+Nora: the board of Lotte's Japanese holding company.
+
+315
+00:20:37,491 --> 00:20:43,011
+Nora: The younger brother counter-coups—and the board ousts the founder himself as chairman.
+
+316
+00:20:43,011 --> 00:20:46,611
+Ben: Wait. He fired his own ninety-two-year-old dad?
+
+317
+00:20:46,611 --> 00:20:52,531
+Nora: One news outlet literally ran the headline: "Son demotes Dad." Soon there were bitter
+
+318
+00:20:52,571 --> 00:20:57,544
+Nora: fights over the father's mental state, until a court appointed him a legal guardian.
+
+319
+00:20:57,598 --> 00:21:02,011
+Nora: The younger brother, Shin Dong-bin, won and still runs Lotte today.
+
+320
+00:21:02,011 --> 00:21:06,291
+Ben: Is there even one chaebol family that just has a normal Thanksgiving?
+
+321
+00:21:06,291 --> 00:21:09,278
+Nora: LG was supposed to be the wholesome exception!
+
+322
+00:21:09,384 --> 00:21:12,171
+Nora: Three generations, zero public feuds.
+
+323
+00:21:12,211 --> 00:21:17,731
+Nora: Except LG had a strict Confucian rule: the crown only goes to the eldest
+
+324
+00:21:17,811 --> 00:21:23,331
+Nora: son. So when the chairman, Koo Bon-moo, had no surviving son, he legally adopted
+
+325
+00:21:23,451 --> 00:21:28,531
+Nora: his own nephew, Koo Kwang-mo, who took over as chairman in 2018 at age
+
+326
+00:21:28,691 --> 00:21:29,451
+Nora: forty.
+
+327
+00:21:29,451 --> 00:21:32,291
+Ben: Corporate dynasty meets Roman Empire.
+
+328
+00:21:32,491 --> 00:21:34,891
+Ben: Very Julius Caesar and Octavian.
+
+329
+00:21:34,891 --> 00:21:40,011
+Nora: Until 2023, when his adoptive mother and his sisters sued him to re-slice the
+
+330
+00:21:40,051 --> 00:21:43,251
+Nora: estate. They lost in February this year.
+
+331
+00:21:43,331 --> 00:21:45,771
+Nora: So the mother took it to family court...
+
+332
+00:21:45,811 --> 00:21:48,131
+Nora: to legally dissolve the adoption.
+
+333
+00:21:48,131 --> 00:21:52,611
+Ben: Hold on. She sued to un-adopt the chairman of LG?
+
+334
+00:21:52,575 --> 00:21:55,655
+Nora: She literally tried to un-adopt him.
+
+335
+00:21:55,935 --> 00:22:00,415
+Nora: The family court threw it out in September, and she's appealing, saying she doesn't
+
+336
+00:22:00,495 --> 00:22:04,015
+Nora: believe she can continue her relationship with him as his mother.
+
+337
+00:22:04,015 --> 00:22:09,375
+Ben: Imagine checking your work email and seeing "Mom has filed an appeal to stop
+
+338
+00:22:09,455 --> 00:22:10,655
+Ben: being your mom."
+
+339
+00:22:10,655 --> 00:22:17,375
+Nora: And then there's the main event: Korea's "divorce of the century." SK Group's chairman,
+
+340
+00:22:17,455 --> 00:22:23,135
+Nora: Chey Tae-won—it's the same Korean surname people usually spell Choi, though his family spells
+
+341
+00:22:23,215 --> 00:22:26,655
+Nora: it C-H-E-Y, closer to how it actually sounds.
+
+342
+00:22:27,375 --> 00:22:32,895
+Nora: Back in 1988, he married Roh Soh-yeong, the daughter of Korea's sitting president, Roh
+
+343
+00:22:32,975 --> 00:22:33,855
+Nora: Tae-woo.
+
+344
+00:22:33,855 --> 00:22:36,575
+Ben: Literally marrying into the presidency.
+
+345
+00:22:37,135 --> 00:22:37,855
+Ben: Subtle.
+
+346
+00:22:37,855 --> 00:22:39,695
+Nora: Oh, it was very subtle.
+
+347
+00:22:40,335 --> 00:22:44,975
+Nora: Four years later, SK won the license for Korea's second mobile phone network with
+
+348
+00:22:45,055 --> 00:22:50,255
+Nora: the highest score—and had to hand it straight back because the public went ballistic
+
+349
+00:22:50,335 --> 00:22:51,415
+Nora: over favoritism.
+
+350
+00:22:52,615 --> 00:22:57,215
+Ben: Turns out "my father-in-law is the president" raises a few eyebrows.
+
+351
+00:22:57,215 --> 00:23:02,255
+Nora: Jump to 2015: Chey publicly admits he's been having an affair and has a
+
+352
+00:23:02,455 --> 00:23:06,175
+Nora: child with another woman. Divorce proceedings begin.
+
+353
+00:23:06,255 --> 00:23:12,495
+Nora: In 2024, an appeals court drops a bombshell—ordering him to pay his ex-wife nearly
+
+354
+00:23:12,575 --> 00:23:17,015
+Nora: one-point-four trillion won, roughly a billion dollars.
+
+355
+00:23:17,295 --> 00:23:19,775
+Nora: Biggest divorce award in Korean history.
+
+356
+00:23:20,415 --> 00:23:26,415
+Nora: Why so high? Because the court credited an alleged thirty-billion-won slush fund her presidential
+
+357
+00:23:26,575 --> 00:23:32,415
+Nora: father had supposedly slipped to SK decades earlier as her family's contribution to the
+
+358
+00:23:32,495 --> 00:23:33,055
+Nora: empire.
+
+359
+00:23:33,055 --> 00:23:39,695
+Ben: Wait—her legal argument was "my dad illegally funneled cash to your company, so I
+
+360
+00:23:39,775 --> 00:23:40,815
+Ben: want my cut"?
+
+361
+00:23:40,815 --> 00:23:46,975
+Nora: Essentially! And in October 2025, the Supreme Court stepped in and tossed that whole
+
+362
+00:23:47,055 --> 00:23:52,495
+Nora: argument out. They said if that money existed, it almost certainly came from bribes
+
+363
+00:23:52,575 --> 00:24:00,095
+Nora: the ex-president took—calling his conduct "antisocial, unethical and immoral"—and you don't get marital credit
+
+364
+00:24:00,175 --> 00:24:01,495
+Nora: for illegal bribe money.
+
+365
+00:24:02,575 --> 00:24:04,415
+Ben: That is a brutal ruling.
+
+366
+00:24:04,975 --> 00:24:08,655
+Ben: "Sorry, ma'am, crooked dad money isn't a marital asset."
+
+367
+00:24:08,856 --> 00:24:13,816
+Nora: Even without the slush fund, though, the retrial in July this year still ordered
+
+368
+00:24:13,896 --> 00:24:19,336
+Nora: him to pay nine hundred and forty-four billion won—about six hundred and fifty to
+
+369
+00:24:19,456 --> 00:24:22,856
+Nora: seven hundred million dollars—in cash.
+
+370
+00:24:23,136 --> 00:24:27,256
+Nora: Then last week, he offered to pay the full amount if she'd settle.
+
+371
+00:24:27,336 --> 00:24:29,696
+Nora: Two days later, her lawyers said no.
+
+372
+00:24:29,976 --> 00:24:32,696
+Nora: Drop your appeal first, then we'll talk.
+
+373
+00:24:32,696 --> 00:24:35,656
+Ben: So as we're sitting here on December first...
+
+374
+00:24:35,656 --> 00:24:37,656
+Nora: Still stuck at the Supreme Court.
+
+375
+00:24:37,736 --> 00:24:38,776
+Nora: Round two.
+
+376
+00:24:38,776 --> 00:24:41,896
+Ben: Okay, pause the billionaires for a second.
+
+377
+00:24:41,976 --> 00:24:45,709
+Ben: What about the normal people who actually keep the lights on?
+
+378
+00:24:45,763 --> 00:24:48,776
+Ben: What's it like working inside one of these monsters?
+
+379
+00:24:48,776 --> 00:24:51,976
+Nora: First, you have to survive the entrance exam.
+
+380
+00:24:52,056 --> 00:24:56,736
+Nora: Samsung runs its own SAT-style test—the GSAT.
+
+381
+00:24:56,776 --> 00:25:02,296
+Nora: In 2016, NPR reported roughly a hundred thousand people sat it on a single
+
+382
+00:25:02,696 --> 00:25:03,216
+Nora: Sunday.
+
+383
+00:25:03,216 --> 00:25:07,456
+Ben: A hundred thousand applicants... for one company.
+
+384
+00:25:07,496 --> 00:25:09,336
+Ben: Why put yourself through that?
+
+385
+00:25:09,336 --> 00:25:15,096
+Nora: One word: pay. In South Korea, the average worker at a big conglomerate makes
+
+386
+00:25:15,216 --> 00:25:20,136
+Nora: roughly double what someone at a small or mid-sized firm makes—about six million won
+
+387
+00:25:20,216 --> 00:25:22,323
+Nora: a month versus three million.
+
+388
+00:25:22,349 --> 00:25:27,296
+Nora: And the big firms only employ around twelve percent of regular wage workers.
+
+389
+00:25:27,296 --> 00:25:31,656
+Ben: So it's basically the Hunger Games for a stable middle-class life.
+
+390
+00:25:31,656 --> 00:25:37,736
+Nora: Nail it, and you're a "Samsung Man." One author compared it to 1950s America—good
+
+391
+00:25:37,816 --> 00:25:41,816
+Nora: salary, better loan terms, huge boost in the marriage market.
+
+392
+00:25:41,816 --> 00:25:44,696
+Ben: And once you're through the gates, what's the vibe?
+
+393
+00:25:44,647 --> 00:25:48,967
+Nora: Historically? Intense bordering on cultish.
+
+394
+00:25:49,287 --> 00:25:55,127
+Nora: In 1993, Chairman Lee Kun-hee summoned around two hundred top executives to a hotel
+
+395
+00:25:55,207 --> 00:26:01,127
+Nora: in Frankfurt, told them Samsung's product quality was an embarrassment, and delivered his famous
+
+396
+00:26:01,207 --> 00:26:05,127
+Nora: line: "Change everything except your wife and children."
+
+397
+00:26:06,247 --> 00:26:08,487
+Ben: That's a punchy hotel conference.
+
+398
+00:26:08,487 --> 00:26:12,647
+Nora: Two years later, he discovers new Samsung phones he'd handed out as New Year's
+
+399
+00:26:12,727 --> 00:26:18,087
+Nora: gifts are defective. So at the Gumi factory, in front of roughly two thousand
+
+400
+00:26:18,167 --> 00:26:23,687
+Nora: employees, they pile up about a hundred and fifty thousand phones and fax machines,
+
+401
+00:26:23,767 --> 00:26:27,207
+Nora: smash them with hammers, and torch the whole heap.
+
+402
+00:26:27,207 --> 00:26:32,487
+Ben: Not a corporate memo. A literal Viking funeral for bad phones.
+
+403
+00:26:32,487 --> 00:26:37,527
+Nora: And there's a wild Reddit post—take it as one guy's anecdote—from a former Samsung
+
+404
+00:26:37,767 --> 00:26:42,567
+Nora: affiliate recruit describing a three-week induction boot camp in the mountains.
+
+405
+00:26:42,647 --> 00:26:44,007
+Nora: Six a.m. to two a.m.
+
+406
+00:26:44,407 --> 00:26:51,607
+Nora: Instructors screaming. Hundreds of new hires in matching blue uniforms rehearsing a giant synchronized
+
+407
+00:26:51,687 --> 00:26:56,567
+Nora: LED-panel routine where one mistake meant everybody started from the top.
+
+408
+00:26:56,567 --> 00:27:00,327
+Ben: That's not onboarding, that's a Pyongyang stadium show.
+
+409
+00:27:00,327 --> 00:27:05,047
+Nora: He literally compared it to North Korea, though he noted Samsung has dropped that
+
+410
+00:27:05,167 --> 00:27:09,927
+Nora: camp since. These days they're trying hard to look chill and flat.
+
+411
+00:27:10,247 --> 00:27:15,767
+Nora: Samsung banned using rank titles—executives started asking staff to call them by their initials.
+
+412
+00:27:16,247 --> 00:27:18,887
+Nora: So Lee Jae-yong became "J.Y."
+
+413
+00:27:18,887 --> 00:27:22,567
+Ben: "Hey J.Y., quick sync?" I don't think I'd have the nerve.
+
+414
+00:27:22,567 --> 00:27:26,807
+Nora: Even better: SK's chairman asked staff to call him...
+
+415
+00:27:27,007 --> 00:27:27,447
+Nora: Tony.
+
+416
+00:27:28,247 --> 00:27:32,327
+Ben: Tony! "Morning, Tony, how's the billion-dollar divorce?"
+
+417
+00:27:32,297 --> 00:27:39,017
+Nora: Online, workers say the culture has softened a lot, though it's still wildly team-dependent.
+
+418
+00:27:39,137 --> 00:27:44,057
+Nora: One hardware engineer who moved from Apple in Cupertino to Samsung called it "night
+
+419
+00:27:44,217 --> 00:27:46,617
+Nora: and day"—super rigid.
+
+420
+00:27:46,617 --> 00:27:49,417
+Ben: What about the legendary after-work drinking?
+
+421
+00:27:49,657 --> 00:27:50,617
+Ben: Still a thing?
+
+422
+00:27:50,617 --> 00:27:57,257
+Nora: Hoesik—getting dragged out for barbecue and soju with your boss until midnight—is definitely fading.
+
+423
+00:27:57,337 --> 00:28:01,657
+Nora: In 2026, more than half of Koreans in their twenties either don't drink at
+
+424
+00:28:01,737 --> 00:28:04,537
+Nora: all or drink less than once a month.
+
+425
+00:28:04,537 --> 00:28:08,857
+Ben: Gen Z quietly killing mandatory corporate liver damage.
+
+426
+00:28:09,097 --> 00:28:10,057
+Ben: Respect.
+
+427
+00:28:10,057 --> 00:28:12,217
+Nora: Work hours are a live fight, too.
+
+428
+00:28:12,297 --> 00:28:18,217
+Nora: Korea only cut the legal maximum workweek to fifty-two hours in 2018; before that
+
+429
+00:28:18,537 --> 00:28:19,977
+Nora: it was sixty-eight.
+
+430
+00:28:19,977 --> 00:28:23,017
+Ben: Sixty-eight hours was the legal week?!
+
+431
+00:28:23,057 --> 00:28:26,937
+Ben: That's basically a part-time job on top of a full-time job.
+
+432
+00:28:26,937 --> 00:28:31,977
+Nora: And right now, the chip giants are lobbying hard to exempt top R&D engineers
+
+433
+00:28:32,057 --> 00:28:36,857
+Nora: from that fifty-two-hour cap. One Korean TV network summed up the debate with the
+
+434
+00:28:36,937 --> 00:28:39,977
+Nora: headline: "Are high earners not human?"
+
+435
+00:28:40,057 --> 00:28:44,537
+Ben: Gonna go out on a limb and say Samsung's legal team is still drafting
+
+436
+00:28:44,617 --> 00:28:45,737
+Ben: their answer to that.
+
+437
+00:28:45,737 --> 00:28:50,537
+Nora: There's a much darker chapter here too, and we shouldn't gloss over it.
+
+438
+00:28:50,577 --> 00:28:54,937
+Nora: Hwang Yu-mi joined a Samsung semiconductor line right out of high school.
+
+439
+00:28:55,017 --> 00:29:01,097
+Nora: Two years later she had leukemia; in 2007, she died at twenty-three.
+
+440
+00:29:01,177 --> 00:29:07,257
+Nora: Her father—a taxi driver—said Samsung offered him about a billion won to walk away.
+
+441
+00:29:07,337 --> 00:29:08,377
+Nora: He refused.
+
+442
+00:29:08,377 --> 00:29:11,817
+Ben: A taxi driver going toe-to-toe with Samsung.
+
+443
+00:29:11,771 --> 00:29:18,331
+Nora: For over a decade. Activists eventually documented more than three hundred sick workers and
+
+444
+00:29:18,451 --> 00:29:24,091
+Nora: over a hundred deaths. A crowdfunded movie about his fight, Another Promise, hit theaters
+
+445
+00:29:24,171 --> 00:29:30,091
+Nora: in 2014. In 2018, Samsung finally gave a formal apology and set up a
+
+446
+00:29:30,211 --> 00:29:35,691
+Nora: compensation fund—though without ever fully admitting the factories caused the cancers.
+
+447
+00:29:35,691 --> 00:29:40,171
+Ben: And I'm guessing unions weren't exactly welcomed with balloons?
+
+448
+00:29:40,171 --> 00:29:45,291
+Nora: Samsung's founder reportedly swore he'd never allow a union until he had dirt over
+
+449
+00:29:45,371 --> 00:29:52,011
+Nora: his eyes. In 2019, Samsung Electronics' board chairman went to jail for union-busting.
+
+450
+00:29:52,091 --> 00:29:57,238
+Nora: In 2020, Lee Jae-yong publicly apologized and ended the no-union rule.
+
+451
+00:29:57,264 --> 00:30:03,051
+Nora: And in 2024 came the first strike in Samsung Electronics' fifty-five-year history.
+
+452
+00:30:03,051 --> 00:30:06,411
+Ben: Fifty-five years without a single strike.
+
+453
+00:30:06,411 --> 00:30:12,251
+Nora: Now—before we hit 2026, I feel like you're waiting for a certain airline story.
+
+454
+00:30:12,251 --> 00:30:16,971
+Ben: If we do a whole chaebol episode and skip the macadamia nuts, listeners will
+
+455
+00:30:17,051 --> 00:30:18,091
+Ben: riot.
+
+456
+00:30:18,091 --> 00:30:21,291
+Nora: First, learn one Korean word: gapjil.
+
+457
+00:30:21,371 --> 00:30:26,171
+Nora: Gap is the stronger party in a contract; jil is a nasty suffix for
+
+458
+00:30:26,651 --> 00:30:32,331
+Nora: behavior. Put them together and gapjil is bullying from the top—treating anyone below you
+
+459
+00:30:32,451 --> 00:30:33,731
+Nora: like furniture.
+
+460
+00:30:33,731 --> 00:30:39,291
+Ben: Every workplace has a little of that, sure, but chaebol gapjil is Olympic-level.
+
+461
+00:30:39,291 --> 00:30:46,291
+Nora: December 2014, JFK airport. A Korean Air A380 is taxiing toward the runway.
+
+462
+00:30:46,331 --> 00:30:50,811
+Nora: Sitting in first class is Heather Cho, Korean Air vice president and the chairman's
+
+463
+00:30:51,251 --> 00:30:54,531
+Nora: daughter. A flight attendant hands her macadamia nuts...
+
+464
+00:30:54,571 --> 00:30:59,131
+Nora: still inside the unopened bag, instead of on a porcelain plate.
+
+465
+00:30:59,131 --> 00:31:00,411
+Ben: The horror.
+
+466
+00:31:00,362 --> 00:31:05,482
+Nora: She allegedly forces the chief purser to kneel and beg, smacks his knuckles with
+
+467
+00:31:05,522 --> 00:31:09,962
+Nora: a tablet, and orders the plane back to the gate to kick him off—delaying
+
+468
+00:31:10,082 --> 00:31:12,522
+Nora: two hundred and fifty passengers.
+
+469
+00:31:12,602 --> 00:31:15,722
+Nora: A first-class passenger who complained afterward got...
+
+470
+00:31:15,802 --> 00:31:17,962
+Nora: a model airplane and a wall calendar.
+
+471
+00:31:19,242 --> 00:31:23,802
+Ben: "Sorry our heiress hijacked your flight over trail mix, here's a nice picture of
+
+472
+00:31:23,882 --> 00:31:25,562
+Ben: a Boeing for your kitchen."
+
+473
+00:31:25,562 --> 00:31:30,362
+Nora: She got a year in prison, cut on appeal—out in about five months.
+
+474
+00:31:30,402 --> 00:31:36,202
+Nora: The purser got demoted. Then in 2018, her younger sister allegedly threw a cup
+
+475
+00:31:36,282 --> 00:31:39,162
+Nora: of water at an ad manager in a meeting.
+
+476
+00:31:39,282 --> 00:31:44,682
+Nora: Their mother was later convicted of assaulting staff, including hurling scissors at them.
+
+477
+00:31:44,762 --> 00:31:50,682
+Nora: By 2019, shareholders had seen enough and voted the father off Korean Air's board—the
+
+478
+00:31:50,762 --> 00:31:54,602
+Nora: first chaebol owner ever kicked off his own flagship board.
+
+479
+00:31:54,682 --> 00:31:56,842
+Nora: He died thirteen days later.
+
+480
+00:31:56,842 --> 00:32:01,882
+Ben: The whole dynasty imploded over nuts, water, and scissors.
+
+481
+00:32:01,882 --> 00:32:09,722
+Nora: And there's a brand-new postscript literally happening today, December first, 2026: Korean media report
+
+482
+00:32:09,802 --> 00:32:14,762
+Nora: that Heather Cho's shares in a Hanjin affiliate—she's changed her name since—are going up
+
+483
+00:32:14,842 --> 00:32:18,202
+Nora: for court auction, seized over unpaid taxes.
+
+484
+00:32:18,202 --> 00:32:21,242
+Ben: The macadamia curse refuses to quit.
+
+485
+00:32:22,282 --> 00:32:25,562
+Nora: One more before we jump to 2026: maetgap.
+
+486
+00:32:25,962 --> 00:32:31,002
+Nora: In 2010, a CEO from a company tied to SK's founding family beat a
+
+487
+00:32:31,122 --> 00:32:36,682
+Nora: protesting truck driver with a baseball bat—and then handed him twenty million won as
+
+488
+00:32:36,762 --> 00:32:38,122
+Nora: payment for the beating.
+
+489
+00:32:38,122 --> 00:32:40,682
+Ben: He wrote him a receipt for assaulting him?!
+
+490
+00:32:40,682 --> 00:32:46,602
+Nora: That's literally what maetgap means: "beating money." And that incident helped inspire the psycho
+
+491
+00:32:46,682 --> 00:32:50,922
+Nora: chaebol villain in Veteran, one of Korea's biggest box-office hits.
+
+492
+00:32:50,922 --> 00:32:55,882
+Ben: Okay. We've done the history, the feuds, the nuts, the bats.
+
+493
+00:32:55,962 --> 00:32:59,402
+Ben: You promised me an unhinged 2026.
+
+494
+00:32:59,482 --> 00:33:00,362
+Ben: Lay it on me.
+
+495
+00:33:00,317 --> 00:33:03,117
+Nora: Remember our Chekhov's gun—Hynix?
+
+496
+00:33:03,117 --> 00:33:06,957
+Ben: The cast-off chip company SK picked up in 2012.
+
+497
+00:33:06,957 --> 00:33:14,157
+Nora: Right. Modern AI runs on a specialty memory chip called HBM—High Bandwidth Memory.
+
+498
+00:33:14,237 --> 00:33:19,250
+Nora: Picture skyscrapers of memory chips stacked right next to an AI processor.
+
+499
+00:33:19,304 --> 00:33:22,717
+Nora: Nvidia can't build data centers without mountains of it.
+
+500
+00:33:22,797 --> 00:33:25,117
+Nora: SK Hynix nailed it first.
+
+501
+00:33:25,197 --> 00:33:32,797
+Nora: Meanwhile, Samsung—the undisputed memory king of the world—spent roughly eighteen months failing Nvidia's quality
+
+502
+00:33:32,877 --> 00:33:33,597
+Nora: tests.
+
+503
+00:33:33,597 --> 00:33:38,757
+Ben: Wait. The company that makes a hundred thousand people take a Sunday exam...
+
+504
+00:33:38,797 --> 00:33:40,797
+Ben: couldn't pass Nvidia's test?
+
+505
+00:33:41,757 --> 00:33:48,557
+Nora: Brutal, right? In spring 2025, Samsung's entire chip division made just four hundred billion
+
+506
+00:33:48,637 --> 00:33:52,797
+Nora: won in quarterly profit—a ninety-four percent collapse.
+
+507
+00:33:52,797 --> 00:33:53,717
+Ben: Ouch.
+
+508
+00:33:53,717 --> 00:33:57,597
+Nora: And then came the wildest whiplash in tech history.
+
+509
+00:33:57,677 --> 00:34:04,637
+Nora: February 2026: Samsung starts shipping the next generation, HBM4, and says it got there
+
+510
+00:34:05,077 --> 00:34:08,450
+Nora: first. AI demand goes completely vertical.
+
+511
+00:34:08,504 --> 00:34:13,837
+Nora: And this October, Samsung reports a single-quarter operating profit of a hundred and seven
+
+512
+00:34:13,957 --> 00:34:17,557
+Nora: trillion won. Over eighty billion dollars.
+
+513
+00:34:17,597 --> 00:34:19,317
+Nora: In ninety days.
+
+514
+00:34:19,317 --> 00:34:22,277
+Ben: Eighty billion dollars in one quarter?!
+
+515
+00:34:22,277 --> 00:34:28,077
+Nora: The biggest quarterly profit any tech company on Earth has ever posted—only Saudi Aramco
+
+516
+00:34:28,197 --> 00:34:32,957
+Nora: has ever beaten it. And here's my favorite absurd detail from that exact same
+
+517
+00:34:33,037 --> 00:34:39,757
+Nora: earnings report: memory prices got so violently expensive that Samsung's own smartphone division lost
+
+518
+00:34:39,877 --> 00:34:43,197
+Nora: roughly four hundred and fifty million dollars that quarter.
+
+519
+00:34:44,117 --> 00:34:49,117
+Ben: Wait—Samsung's chip division priced its own phone division into a loss?!
+
+520
+00:34:49,064 --> 00:34:55,544
+Nora: Literally cannibalized itself! One analyst called Samsung "a memory maker with a phone business
+
+521
+00:34:55,624 --> 00:34:59,544
+Nora: attached"—and the stock actually fell four percent that day.
+
+522
+00:35:00,264 --> 00:35:06,584
+Nora: Meanwhile, back in June, SK Hynix briefly passed Samsung's common shares to become Korea's
+
+523
+00:35:06,664 --> 00:35:11,864
+Nora: most valuable company—the first new number one on the Korean stock exchange since the
+
+524
+00:35:11,944 --> 00:35:18,424
+Nora: year 2000. Samsung grumbled that its preferred shares should count too, which feels very
+
+525
+00:35:18,504 --> 00:35:19,464
+Nora: on-brand.
+
+526
+00:35:19,464 --> 00:35:23,384
+Ben: The cast-off stepchild dethroned the golden child.
+
+527
+00:35:23,384 --> 00:35:26,264
+Nora: And the windfall hit the factory floor.
+
+528
+00:35:26,344 --> 00:35:31,464
+Nora: SK Hynix sets aside ten percent of its operating profit for employee bonuses, with
+
+529
+00:35:31,704 --> 00:35:37,144
+Nora: zero cap. This year, estimates put the average payout in the hundreds of thousands
+
+530
+00:35:37,184 --> 00:35:40,104
+Nora: of dollars per worker, partly in stock.
+
+531
+00:35:40,104 --> 00:35:45,944
+Ben: Hold on. Regular engineers, pulling bonuses in the hundreds of thousands of dollars?
+
+532
+00:35:45,944 --> 00:35:51,464
+Nora: Naturally, Samsung's workforce looked across the fence and went: excuse us.
+
+533
+00:35:52,104 --> 00:35:58,184
+Nora: In May, nearly forty-eight thousand Samsung workers prepared to launch an eighteen-day general strike.
+
+534
+00:35:58,664 --> 00:36:03,464
+Nora: The prime minister warned losses could hit a hundred trillion won if chip wafers
+
+535
+00:36:03,544 --> 00:36:07,944
+Nora: had to be scrapped. Management caved about ninety minutes before the strike was due
+
+536
+00:36:08,024 --> 00:36:11,544
+Nora: to start, and agreed to a bonus pool of ten and a half percent
+
+537
+00:36:11,624 --> 00:36:12,904
+Nora: of chip profits.
+
+538
+00:36:12,904 --> 00:36:15,864
+Ben: Ninety minutes! That's a movie ending.
+
+539
+00:36:15,864 --> 00:36:19,384
+Nora: Except Samsung pays bonuses by division.
+
+540
+00:36:19,544 --> 00:36:25,064
+Nora: So engineers in Samsung's struggling contract-manufacturing unit got a fraction of what the memory
+
+541
+00:36:25,144 --> 00:36:30,744
+Nora: folks got. One engineer told MIT Technology Review that his own team leader told
+
+542
+00:36:30,864 --> 00:36:37,064
+Nora: them all to jump ship to SK Hynix—and almost his entire thirty-person team applied.
+
+543
+00:36:37,984 --> 00:36:41,944
+Ben: That's a team leader who genuinely cares about his direct reports.
+
+544
+00:36:41,944 --> 00:36:46,584
+Nora: Now zoom out to the whole Korean stock market, because this part is pure
+
+545
+00:36:46,744 --> 00:36:53,384
+Nora: fever dream. President Lee Jae-myung, elected in 2025, ran on a bold promise: get
+
+546
+00:36:53,424 --> 00:36:57,704
+Nora: the KOSPI, Korea's benchmark index, to five thousand.
+
+547
+00:36:57,784 --> 00:37:01,784
+Nora: Early in 2025 it was sitting around two and a half thousand.
+
+548
+00:37:01,784 --> 00:37:06,104
+Ben: Doubling the national stock index as a campaign slogan.
+
+549
+00:37:06,184 --> 00:37:07,144
+Ben: Ambitious.
+
+550
+00:37:07,096 --> 00:37:11,496
+Nora: It blew past five thousand in January 2026.
+
+551
+00:37:11,616 --> 00:37:14,776
+Nora: Then six thousand. Seven. Eight.
+
+552
+00:37:14,856 --> 00:37:21,016
+Nora: Nine. Hit an intraday record of nine thousand, three hundred and eighty-five in June.
+
+553
+00:37:21,096 --> 00:37:26,456
+Nora: And right at that exact euphoric peak, the global index provider MSCI came out
+
+554
+00:37:26,536 --> 00:37:32,256
+Nora: and said... yeah, we're still not upgrading South Korea to "developed market" status.
+
+555
+00:37:32,456 --> 00:37:34,936
+Nora: Earliest shot now is 2029.
+
+556
+00:37:36,176 --> 00:37:40,016
+Ben: You triple the stock market and Wall Street still leaves you in the kids'
+
+557
+00:37:40,056 --> 00:37:40,776
+Ben: section?
+
+558
+00:37:40,776 --> 00:37:45,416
+Nora: And then November hit. Global AI chip stocks tanked.
+
+559
+00:37:45,496 --> 00:37:51,736
+Nora: By November twenty-fifth, the KOSPI crashed to four thousand, six hundred and ninety-seven—down nearly
+
+560
+00:37:51,816 --> 00:37:53,656
+Nora: fifty percent from its peak.
+
+561
+00:37:53,656 --> 00:37:56,776
+Ben: So the president hit KOSPI five thousand...
+
+562
+00:37:56,896 --> 00:37:58,616
+Ben: both coming and going.
+
+563
+00:37:58,616 --> 00:38:02,216
+Nora: Literally on the escalator up and the trapdoor down.
+
+564
+00:38:02,296 --> 00:38:06,216
+Nora: It's bounced back above five thousand this week, for whatever that's worth.
+
+565
+00:38:06,216 --> 00:38:12,616
+Ben: Okay, stock bubbles pop. Is anything underneath actually changing, or is this just the
+
+566
+00:38:12,776 --> 00:38:15,576
+Ben: same chaebol movie with shinier graphics?
+
+567
+00:38:15,576 --> 00:38:19,256
+Nora: Here's the part that actually might change Korea for good.
+
+568
+00:38:19,336 --> 00:38:24,616
+Nora: Lee Jae-myung's government rewrote Korea's Commercial Act three times in nine months.
+
+569
+00:38:24,696 --> 00:38:30,056
+Nora: One: company directors now owe a legal duty to all shareholders, not just an
+
+570
+00:38:30,136 --> 00:38:37,096
+Nora: abstract "company." Two: big listed firms have to allow cumulative voting, so minority shareholders
+
+571
+00:38:37,176 --> 00:38:40,256
+Nora: can pool votes to put their own people on the board.
+
+572
+00:38:40,296 --> 00:38:44,936
+Nora: Three: when companies buy back their own treasury shares, they now have to cancel
+
+573
+00:38:45,216 --> 00:38:49,536
+Nora: them—no more hoarding them in a drawer as a secret family voting shield.
+
+574
+00:38:49,536 --> 00:38:52,536
+Ben: Wait—did the chaebol just roll over and take that?
+
+575
+00:38:52,536 --> 00:38:56,576
+Nora: Samsung's shareholders voted to adopt cumulative voting in March...
+
+576
+00:38:56,616 --> 00:39:02,296
+Nora: and at the exact same meeting, quietly changed directors' terms from "three years" to
+
+577
+00:39:02,336 --> 00:39:07,736
+Nora: "not more than three years." Which governance watchdogs say lets them stagger elections and
+
+578
+00:39:07,896 --> 00:39:09,576
+Nora: defang the whole reform.
+
+579
+00:39:10,376 --> 00:39:13,976
+Ben: Truly, never bet against a chaebol corporate lawyer.
+
+580
+00:39:13,946 --> 00:39:19,226
+Nora: And Lee Jae-yong himself? The Supreme Court finally cleared him of the 2015 merger
+
+581
+00:39:19,306 --> 00:39:24,346
+Nora: fraud charges in July 2025—a full decade after the deal.
+
+582
+00:39:24,666 --> 00:39:30,266
+Nora: He's executive chairman, yet he's still not a registered director on Samsung Electronics' board.
+
+583
+00:39:30,826 --> 00:39:34,506
+Nora: The only big-four boss sitting off his own board.
+
+584
+00:39:34,506 --> 00:39:37,866
+Ben: All the steering wheel, none of the legal liability.
+
+585
+00:39:37,866 --> 00:39:42,186
+Nora: Though give the family credit on PR: while Lee Jae-yong stays off the board
+
+586
+00:39:42,266 --> 00:39:47,306
+Nora: and swears he won't hand control to his kids, his American-born son gave up
+
+587
+00:39:47,386 --> 00:39:51,546
+Nora: his U.S. citizenship last year, so he could serve as a Korean Navy officer
+
+588
+00:39:51,706 --> 00:39:53,626
+Nora: instead of skipping military service.
+
+589
+00:39:54,186 --> 00:39:58,506
+Nora: In a country that's furious about rich kids dodging the draft, that went down
+
+590
+00:39:58,746 --> 00:39:59,626
+Nora: very well.
+
+591
+00:39:59,626 --> 00:40:03,866
+Ben: Okay, fair play to the kid—that's a tough one to be cynical about.
+
+592
+00:40:03,866 --> 00:40:09,786
+Nora: Meanwhile, the family just finished paying off the twelve-trillion-won inheritance tax from Lee Kun-hee's
+
+593
+00:40:09,866 --> 00:40:17,306
+Nora: estate—roughly eight to ten billion dollars, paid over five years, plus donating twenty-three thousand
+
+594
+00:40:17,386 --> 00:40:22,906
+Nora: artworks to the public, including Picassos, Monets, and Korean national treasures.
+
+595
+00:40:22,906 --> 00:40:25,706
+Ben: Not a bad consolation prize for the taxpayers.
+
+596
+00:40:25,706 --> 00:40:30,506
+Nora: And right after that wrapped up this spring, Lee's mother started transferring trillions of
+
+597
+00:40:30,586 --> 00:40:33,466
+Nora: won in remaining Samsung shares to him.
+
+598
+00:40:33,546 --> 00:40:40,346
+Nora: Conveniently, Samsung also just paid a monster quarterly dividend—giving Lee Jae-yong personally around four
+
+599
+00:40:40,506 --> 00:40:46,746
+Nora: hundred and fifty billion won before tax, over three hundred million dollars, from a
+
+600
+00:40:46,826 --> 00:40:51,226
+Nora: single quarter. Enough to make a serious dent in the new gift tax.
+
+601
+00:40:51,226 --> 00:40:54,666
+Ben: Everything in that family runs like Swiss clockwork.
+
+602
+00:40:54,666 --> 00:40:59,386
+Nora: And outside semiconductors, 2026 hasn't been any quieter.
+
+603
+00:40:59,506 --> 00:41:02,746
+Nora: Take Hyundai: in September 2025, U.S.
+
+604
+00:41:02,826 --> 00:41:08,266
+Nora: immigration agents raided the Hyundai and LG battery plant site in Georgia, detaining about
+
+605
+00:41:08,346 --> 00:41:13,746
+Nora: four hundred and seventy-five people—over three hundred of them Korean workers.
+
+606
+00:41:13,786 --> 00:41:16,626
+Nora: Seoul sent a charter jet to bring them home.
+
+607
+00:41:16,666 --> 00:41:21,706
+Nora: Nobody was ever charged, and over three hundred workers are now pursuing legal claims
+
+608
+00:41:21,866 --> 00:41:27,706
+Nora: against U.S. agencies. Yet two weeks after the raid, Hyundai pledged billions more to
+
+609
+00:41:27,906 --> 00:41:28,906
+Nora: Georgia anyway.
+
+610
+00:41:28,906 --> 00:41:31,066
+Ben: Let me guess—U.S. tariffs?
+
+611
+00:41:31,037 --> 00:41:38,317
+Nora: U.S. tariffs. Over at Hanwha—remember our bar-fight chairman?—the defense boom just vaulted them into
+
+612
+00:41:38,357 --> 00:41:41,917
+Nora: Korea's top five conglomerates for the first time.
+
+613
+00:41:41,997 --> 00:41:46,477
+Nora: They bought a shipyard in Philadelphia, and this October won the first U.S.
+
+614
+00:41:46,557 --> 00:41:49,917
+Nora: Navy warship order ever handed to a Korean firm.
+
+615
+00:41:49,917 --> 00:41:52,637
+Ben: From bar brawl to building ships for the U.S.
+
+616
+00:41:52,717 --> 00:41:55,357
+Ben: Navy. What a character arc.
+
+617
+00:41:55,357 --> 00:42:00,717
+Nora: And poor Lotte? Five straight years of chemical losses meant that for about two
+
+618
+00:42:00,797 --> 00:42:06,237
+Nora: years, they literally had Lotte World Tower pledged as collateral for their chemical unit's
+
+619
+00:42:06,277 --> 00:42:07,117
+Nora: bonds.
+
+620
+00:42:07,117 --> 00:42:10,877
+Ben: They pawned the skyscraper named after the sad German novel?!
+
+621
+00:42:11,757 --> 00:42:15,117
+Nora: Just got it out of hock this November after paying the bonds down.
+
+622
+00:42:15,117 --> 00:42:18,157
+Ben: Okay, zoom all the way out for me.
+
+623
+00:42:18,237 --> 00:42:24,957
+Ben: After the bribes, the nuts, the bonuses, the bailouts—how do regular Koreans actually feel
+
+624
+00:42:25,037 --> 00:42:26,397
+Ben: about these families?
+
+625
+00:42:26,397 --> 00:42:29,957
+Nora: That's the contradiction that makes Korea fascinating.
+
+626
+00:42:29,997 --> 00:42:35,837
+Nora: In surveys, roughly two-thirds of Koreans—and three-quarters of people in their twenties and thirties—view
+
+627
+00:42:35,917 --> 00:42:40,957
+Nora: the chaebol negatively. Their biggest TV hits cast them as monsters.
+
+628
+00:42:41,077 --> 00:42:46,477
+Nora: Reborn Rich, about a murdered secretary reincarnated as the youngest grandson of a thinly
+
+629
+00:42:46,557 --> 00:42:51,597
+Nora: veiled Samsung, was the highest-rated miniseries in Korea in 2022.
+
+630
+00:42:51,597 --> 00:42:53,757
+Ben: So everybody hates them.
+
+631
+00:42:53,757 --> 00:42:57,237
+Nora: Except two-thirds backed pardoning the Samsung heir.
+
+632
+00:42:57,277 --> 00:43:01,477
+Nora: And most young graduates still desperately want a chaebol job.
+
+633
+00:43:01,477 --> 00:43:05,597
+Ben: It's the billionaire version of hating the casino while still lining up at the
+
+634
+00:43:05,677 --> 00:43:06,877
+Ben: blackjack table.
+
+635
+00:43:07,668 --> 00:43:12,188
+Nora: Exactly. Because both halves of the story are true at the same time.
+
+636
+00:43:12,748 --> 00:43:17,868
+Nora: The chaebol are a huge reason South Korea went from war-torn poverty to exporting
+
+637
+00:43:17,948 --> 00:43:21,068
+Nora: over seven hundred billion dollars of goods last year.
+
+638
+00:43:21,708 --> 00:43:26,668
+Nora: And they're also why an absurd amount of power still sits inside a handful
+
+639
+00:43:26,748 --> 00:43:28,228
+Nora: of family trees.
+
+640
+00:43:28,228 --> 00:43:30,588
+Ben: Think the balance is finally tipping?
+
+641
+00:43:30,588 --> 00:43:34,188
+Nora: Slowly. Minority shareholders have real laws now.
+
+642
+00:43:34,668 --> 00:43:39,868
+Nora: Unions have actual teeth. Factory and chip workers are collecting bonuses that would make
+
+643
+00:43:39,908 --> 00:43:42,268
+Nora: a Wall Street managing director blush.
+
+644
+00:43:42,828 --> 00:43:46,668
+Nora: And the families are having to answer to other people, more than they ever
+
+645
+00:43:46,828 --> 00:43:47,548
+Nora: have.
+
+646
+00:43:47,548 --> 00:43:49,708
+Ben: Emphasis on slowly.
+
+647
+00:43:49,708 --> 00:43:54,988
+Nora: Definitely slowly. You know, I keep coming back to Chung Ju-yung and his cows.
+
+648
+00:43:55,628 --> 00:44:00,428
+Nora: One cow stolen at the start, paid back a thousand and one times over—with
+
+649
+00:44:00,508 --> 00:44:05,628
+Nora: CNN rolling live. That kind of is the chaebol bargain, isn't it?
+
+650
+00:44:06,108 --> 00:44:10,668
+Nora: Take something messy at the beginning, then return it with a spectacle so huge
+
+651
+00:44:11,068 --> 00:44:13,668
+Nora: nobody knows whether to clap or complain.
+
+652
+00:44:13,668 --> 00:44:16,548
+Ben: Honestly, it's a hell of a closing image.
+
+653
+00:44:16,548 --> 00:44:18,028
+Nora: Just one little footnote, though.
+
+654
+00:44:18,588 --> 00:44:23,228
+Nora: Reportedly, a lot of those cows didn't survive their first winter in North Korea.
+
+655
+00:44:25,628 --> 00:44:29,068
+Ben: Nora. Why would you end on dead cows?
+
+656
+00:44:30,108 --> 00:44:31,628
+Nora: Welcome to the rabbit hole.
+
+657
+00:44:31,748 --> 00:44:33,468
+Nora: Thanks for listening to Rabbit Holes.
+
+658
+00:44:33,468 --> 00:44:34,588
+Ben: See you next time.
