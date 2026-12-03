@@ -1,0 +1,685 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.080
+<v Ben>[calm, amused] Picture Wednesday night, December second, twenty twenty-six.
+
+00:00:04.120 --> 00:00:09.360
+<v Ben>You're scrolling on your phone, and Cloudflare's chief executive posts on X: "Do not
+
+00:00:09.440 --> 00:00:12.240
+<v Ben>ignore this. Do not underestimate it.
+
+00:00:12.400 --> 00:00:14.320
+<v Ben>Yes, we were briefed on something.
+
+00:00:14.400 --> 00:00:16.320
+<v Ben>Yes, it's a big deal.
+
+00:00:16.440 --> 00:00:18.920
+<v Ben>No, we can't give you all the details yet."
+
+00:00:19.560 --> 00:00:21.920
+<v Nora>Not the bedtime reading anyone asked for.
+
+00:00:21.920 --> 00:00:27.440
+<v Ben>It gets better. Someone asks Matthew Prince point blank, "So y'all did crack R
+
+00:00:27.520 --> 00:00:31.093
+<v Ben>S A twenty forty-eight?" — one of the core locks guarding the web.
+
+00:00:32.200 --> 00:00:34.180
+<v Ben>Prince replies with six words.
+
+00:00:34.200 --> 00:00:37.000
+<v Ben>[slower, letting it land] "There are things worse than that."
+
+00:00:37.000 --> 00:00:42.400
+<v Nora>[half-laughing, incredulous] Six words, over two hundred and sixty thousand views...
+
+00:00:42.520 --> 00:00:43.520
+<v Nora>then deleted.
+
+00:00:43.520 --> 00:00:48.800
+<v Ben>Right after telling another user, "Assume anything that uses R S A or Elliptic
+
+00:00:48.880 --> 00:00:55.200
+<v Ben>Curve cryptography." By Thursday morning, Bitcoin had fallen several per cent, and tech Twitter
+
+00:00:55.320 --> 00:00:59.120
+<v Ben>was torn between buying tinned beans and calling it a stock pump.
+
+00:00:59.120 --> 00:01:00.880
+<v Nora>[warm, brisk] Welcome to Rabbit Holes.
+
+00:01:01.040 --> 00:01:01.560
+<v Nora>I'm Nora.
+
+00:01:01.560 --> 00:01:07.000
+<v Ben>I'm Ben. Today we're unpacking the "cryptography panic" — the sudden fear that the
+
+00:01:07.040 --> 00:01:13.084
+<v Ben>invisible mathematical locks guarding our banks, messages, and websites might be getting picked.
+
+00:01:13.396 --> 00:01:17.840
+<v Nora>Along with the "quantum maths" behind it — new attacks built for quantum computers
+
+00:01:18.400 --> 00:01:22.960
+<v Nora>— why eight rival tech giants and the N S A spoke in unison,
+
+00:01:23.040 --> 00:01:28.640
+<v Nora>what "post-A I cryptography" means, and whether to worry or just update your phone.
+
+00:01:28.640 --> 00:01:32.160
+<v Ben>To see why nerves are fried, rewind a few days.
+
+00:01:32.240 --> 00:01:37.200
+<v Ben>This week wasn't one story — it was TWO colliding with awful timing.
+
+00:01:37.200 --> 00:01:41.600
+<v Nora>All late November, rumours flew that an A I lab had cracked R S
+
+00:01:41.680 --> 00:01:45.440
+<v Nora>A. People believed it because of the mood in maths.
+
+00:01:45.600 --> 00:01:50.960
+<v Nora>Around November twentieth, an Anthropic mathematician released a proof of the Riemann Hypothesis made
+
+00:01:51.040 --> 00:01:51.840
+<v Nora>with Claude.
+
+00:01:52.039 --> 00:01:57.879
+<v Ben>One of maths' biggest unsolved puzzles, a hundred and sixty-seven years old.
+
+00:01:57.959 --> 00:02:02.999
+<v Ben>And within a day, the computer proof-checkers said the proof holds — even if
+
+00:02:03.079 --> 00:02:05.879
+<v Ben>humans are still working out how it works.
+
+00:02:05.959 --> 00:02:10.599
+<v Ben>In July an earlier Claude model had already found a weakness in a candidate
+
+00:02:10.799 --> 00:02:16.039
+<v Ben>scheme called Hawk, knocking it out of the standards race, plus a faster attack
+
+00:02:16.119 --> 00:02:18.039
+<v Ben>on weakened A E S.
+
+00:02:18.199 --> 00:02:23.719
+<v Ben>Then quantum theorist Scott Aaronson wrote he was "virtually certain" A I labs were
+
+00:02:23.759 --> 00:02:26.039
+<v Ben>sitting on cryptographic bombshells.
+
+00:02:26.439 --> 00:02:32.279
+<v Nora>So when rumours leaked of a new Anthropic paper, the internet lost its mind.
+
+00:02:32.599 --> 00:02:37.319
+<v Nora>One crypto boss tweeted a scrambled fingerprint — a hash — of the title
+
+00:02:37.479 --> 00:02:43.639
+<v Nora>to prove inside info, forgot random noise, and someone on X guessed plausible titles
+
+00:02:43.799 --> 00:02:44.839
+<v Nora>until they cracked it.
+
+00:02:46.039 --> 00:02:48.599
+<v Ben>A crypto boss forgetting crypto.
+
+00:02:48.919 --> 00:02:55.479
+<v Ben>Then on Monday, November thirtieth, Anthropic dropped four papers from an unreleased Claude model,
+
+00:02:55.559 --> 00:03:00.759
+<v Ben>led by a two-hundred-and-eighty-three-page monster with computer-checked proofs.
+
+00:03:00.879 --> 00:03:04.759
+<v Ben>Its title began with the most reassuring word in computer science.
+
+00:03:04.759 --> 00:03:07.399
+<v Nora>[grinning, full clear voice] The word was "Galactic."
+
+00:03:07.399 --> 00:03:15.319
+<v Ben>"Galactic quasi-polynomial quantum algorithms for integral and module lattices." A "galactic algorithm" works on
+
+00:03:15.599 --> 00:03:20.119
+<v Ben>paper only if your numbers fill a galaxy — useless in real life.
+
+00:03:20.199 --> 00:03:24.999
+<v Ben>It didn't touch R S A; it targeted the maths behind the NEW post-quantum
+
+00:03:25.079 --> 00:03:25.959
+<v Ben>standards.
+
+00:03:25.959 --> 00:03:30.839
+<v Nora>An independent panel — the Cryptography Incident Review Group — found that on real
+
+00:03:30.919 --> 00:03:35.399
+<v Nora>keys it takes WAY more than two to the power of a thousand quantum
+
+00:03:35.479 --> 00:03:39.879
+<v Nora>steps. There are only about two to the power of two hundred and sixty-six
+
+00:03:40.039 --> 00:03:42.159
+<v Nora>atoms in the observable universe.
+
+00:03:42.439 --> 00:03:49.426
+<v Nora>Plus Anthropic's other three papers actually STRENGTHENED the foundations of plain, unstructured lattices —
+
+00:03:49.452 --> 00:03:52.239
+<v Nora>the maths underneath lattice crypto broadly.
+
+00:03:52.239 --> 00:03:55.079
+<v Ben>Monday night: huge sigh of relief.
+
+00:03:55.559 --> 00:04:00.919
+<v Ben>Cloudflare blogs "post-quantum is still safe." Everyone rolls their eyes.
+
+00:04:02.679 --> 00:04:07.639
+<v Ben>[long pause] Forty-eight hours later, Wednesday, December second, the N S A rings the
+
+00:04:07.719 --> 00:04:08.519
+<v Ben>fire bell.
+
+00:04:08.477 --> 00:04:12.237
+<v Nora>[serious, measured] The N S A tells U S National Security System operators to
+
+00:04:12.344 --> 00:04:16.317
+<v Nora>"immediately accelerate" moving to post-quantum encryption.
+
+00:04:16.397 --> 00:04:22.797
+<v Nora>Why? Frontier A I companies — plural — had "responsibly disclosed recent discoveries that
+
+00:04:22.877 --> 00:04:27.117
+<v Nora>impact the security of some cryptographic systems currently in use."
+
+00:04:27.117 --> 00:04:31.677
+<v Ben>In a calmer joint statement with the White House cyber office and the Cybersecurity
+
+00:04:31.757 --> 00:04:38.637
+<v Ben>and Infrastructure Security Agency, Sissa, they stressed these advances "do not present an immediate
+
+00:04:38.757 --> 00:04:44.237
+<v Ben>and widespread threat", while urging industry to "expeditiously upgrade".
+
+00:04:44.317 --> 00:04:49.917
+<v Ben>Oh, and Washington calls A I "Super Intelligence" — S I — which certainly
+
+00:04:49.957 --> 00:04:51.597
+<v Ben>keeps everybody calm.
+
+00:04:51.597 --> 00:04:59.517
+<v Nora>Hours later, eight fierce rivals — Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, Open A
+
+00:04:59.597 --> 00:05:04.957
+<v Nora>I, and Oracle — issued a rare two-sentence statement saying they "strongly support" the
+
+00:05:05.037 --> 00:05:08.797
+<v Nora>U S guidance and want migration "as soon as possible."
+
+00:05:08.797 --> 00:05:14.477
+<v Ben>Asked if this was Monday's galactic paper, Prince said: "Two completely separate things.
+
+00:05:14.877 --> 00:05:18.957
+<v Ben>What we were briefed on today was siloed from what was announced yesterday."
+
+00:05:18.957 --> 00:05:23.917
+<v Nora>Before we decode that briefing, let's unpack the locks — R S A, elliptic
+
+00:05:24.037 --> 00:05:27.877
+<v Nora>curves, quantum computers, and lattices — in plain English.
+
+00:05:27.877 --> 00:05:31.877
+<v Ben>[warm, clear] Picture a brass padlock you hand out to the whole world —
+
+00:05:31.917 --> 00:05:37.277
+<v Ben>open. Anyone can drop a message in a box and snap YOUR padlock shut.
+
+00:05:37.397 --> 00:05:40.397
+<v Ben>That open padlock is your public key.
+
+00:05:40.477 --> 00:05:44.077
+<v Ben>Only YOU hold the brass key — your private key.
+
+00:05:44.077 --> 00:05:47.237
+<v Nora>For digital signatures, think of a wax seal.
+
+00:05:47.277 --> 00:05:51.197
+<v Nora>Only you own the signet ring — your private key — while anyone with
+
+00:05:51.277 --> 00:05:55.877
+<v Nora>your seal pattern — your public key — can verify the wax is yours.
+
+00:05:55.917 --> 00:05:59.997
+<v Nora>That's how websites, updates, and Bitcoin prove who sent them.
+
+00:06:00.117 --> 00:06:05.357
+<v Nora>Both rely on a one-way mathematical street: mixing yellow and secret blue paint into
+
+00:06:05.797 --> 00:06:09.597
+<v Nora>green. Easy to mix; nearly impossible to un-mix.
+
+00:06:09.554 --> 00:06:12.474
+<v Ben>Today's web uses two flavours of that trick.
+
+00:06:12.754 --> 00:06:19.314
+<v Ben>Older is R S A: multiply two huge primes in a split second; hand
+
+00:06:19.394 --> 00:06:24.514
+<v Ben>someone only the product for a twenty-forty-eight-bit key and ask for the primes, and
+
+00:06:24.594 --> 00:06:28.634
+<v Ben>an ordinary computer takes longer than the age of the universe.
+
+00:06:28.634 --> 00:06:31.954
+<v Nora>The sleeker cousin is Elliptic Curve Cryptography.
+
+00:06:32.594 --> 00:06:36.994
+<v Nora>Picture a looping curve on a graph: bounce a dot around it a secret
+
+00:06:37.074 --> 00:06:40.354
+<v Nora>number of times and share only where you landed.
+
+00:06:40.674 --> 00:06:46.994
+<v Nora>Counting backwards is brutally hard classically — giving equal strength with tiny, fast keys.
+
+00:06:47.554 --> 00:06:56.034
+<v Nora>That's why two-hundred-and-fifty-six-bit curves run almost everything: browser padlocks, Signal, WhatsApp, server logins, and
+
+00:06:56.114 --> 00:06:56.794
+<v Nora>Bitcoin.
+
+00:06:56.794 --> 00:07:00.594
+<v Ben>[leaning in] Enter Peter Shor in nineteen ninety-four.
+
+00:07:00.714 --> 00:07:06.194
+<v Ben>He proved a large, clean quantum computer doesn't just guess faster — it uses
+
+00:07:06.354 --> 00:07:12.034
+<v Ben>quantum interference to spot hidden rhythms in the maths, like hearing a chord's pitch
+
+00:07:12.274 --> 00:07:15.274
+<v Ben>instead of testing piano keys one by one.
+
+00:07:15.274 --> 00:07:20.994
+<v Nora>Both prime factoring and elliptic curves have hidden rhythms Shor hears, so one big
+
+00:07:21.074 --> 00:07:23.794
+<v Nora>quantum computer pops both locks.
+
+00:07:24.274 --> 00:07:29.474
+<v Nora>Two footnotes: symmetric encryption like A E S — which scrambles your data once
+
+00:07:29.554 --> 00:07:33.874
+<v Nora>the padlock agrees a key — and passwords aren't what Shor breaks.
+
+00:07:34.514 --> 00:07:38.034
+<v Nora>And today's quantum machines are still small and noisy.
+
+00:07:38.514 --> 00:07:44.114
+<v Nora>To break R S A or elliptic curves they'd need thousands of clean, error-corrected
+
+00:07:44.194 --> 00:07:48.834
+<v Nora>qubits — the quantum version of a bit — and nobody's built anywhere near
+
+00:07:48.914 --> 00:07:49.514
+<v Nora>that yet.
+
+00:07:49.514 --> 00:07:54.594
+<v Ben>[energetic, clear] That's why "post-quantum" cryptography exists — and no, you don't need a
+
+00:07:54.714 --> 00:08:01.154
+<v Ben>quantum phone. It runs on ordinary laptops, using new puzzles with no quantum rhythm.
+
+00:08:01.234 --> 00:08:06.994
+<v Ben>The main family is lattices: a giant grid of dots in hundreds of dimensions.
+
+00:08:07.114 --> 00:08:11.314
+<v Ben>Drop someone slightly off a dot with deliberate noise and ask for the nearest
+
+00:08:11.474 --> 00:08:15.034
+<v Ben>point — even a quantum computer gets lost in that fog.
+
+00:08:15.034 --> 00:08:19.954
+<v Nora>In August twenty twenty-four, the U S standards body N I S T finalized
+
+00:08:20.034 --> 00:08:26.674
+<v Nora>the main replacements: M L KEM — Module-Lattice Key Encapsulation Mechanism — for swapping
+
+00:08:26.754 --> 00:08:30.274
+<v Nora>keys, and M L D S A for signatures.
+
+00:08:30.642 --> 00:08:36.802
+<v Ben>The good news headlines bury: for live web traffic, the switch is ALREADY huge.
+
+00:08:37.442 --> 00:08:43.122
+<v Ben>Seventy-three per cent of human traffic hitting Cloudflare is ALREADY post-quantum encrypted.
+
+00:08:43.762 --> 00:08:50.082
+<v Ben>Chrome, Apple iMessage, and Signal run it too — mostly as "hybrids", snapping BOTH
+
+00:08:50.202 --> 00:08:54.562
+<v Ben>an old elliptic curve lock AND an M L KEM lock on the same
+
+00:08:54.722 --> 00:08:57.522
+<v Ben>door, so a burglar must pick both.
+
+00:08:57.522 --> 00:09:02.242
+<v Nora>Where we STILL lag is signatures, certificates, and old hardware.
+
+00:09:02.322 --> 00:09:08.082
+<v Nora>You can patch Chrome overnight; you can't easily patch smart meters, cars, routers, or
+
+00:09:08.162 --> 00:09:14.322
+<v Nora>card terminals. That's why deadlines ran to twenty thirty, twenty thirty-one, and twenty thirty-five.
+
+00:09:14.322 --> 00:09:19.362
+<v Ben>[slower, intrigued] So if quantum hardware is years off, why did Matthew Prince call
+
+00:09:19.442 --> 00:09:21.762
+<v Ben>these standards "post-A I"?
+
+00:09:21.762 --> 00:09:27.362
+<v Nora>Because for thirty years, everyone assumed breaking these locks meant waiting for a futuristic
+
+00:09:27.522 --> 00:09:32.642
+<v Nora>quantum fridge. Nobody planned for a twist: what if an A I finds a
+
+00:09:32.722 --> 00:09:39.202
+<v Nora>CLASSICAL shortcut on ordinary computers, connecting maths papers across fields — far more than
+
+00:09:39.282 --> 00:09:41.722
+<v Nora>any single human could ever read?
+
+00:09:41.762 --> 00:09:45.922
+<v Nora>Suddenly it's an A I clock, not a quantum-physics clock.
+
+00:09:45.922 --> 00:09:51.562
+<v Ben>That's why cryptographers dissected Wednesday's N S A advisory word by word.
+
+00:09:51.602 --> 00:09:57.042
+<v Ben>The sharpest read came from Filippo Valsorda, a former Google cryptography engineer.
+
+00:09:57.042 --> 00:10:02.402
+<v Nora>[cautious, clear] Big caveat: Valsorda is reading between the lines, NOT reporting confirmed fact
+
+00:10:02.802 --> 00:10:06.442
+<v Nora>— and peers note he's more urgent on timelines than most.
+
+00:10:06.482 --> 00:10:08.722
+<v Nora>Still, the clues jump out.
+
+00:10:08.722 --> 00:10:14.642
+<v Ben>Clue one: the N S A cites A I discoveries "alongside the existing concerns
+
+00:10:14.722 --> 00:10:21.122
+<v Ben>about quantum computing", with zero mention of quantum hardware — pointing, Valsorda argues, to
+
+00:10:21.282 --> 00:10:28.482
+<v Ben>a classical attack. Clue two: its checklist of risky algorithms flags "elliptic curves other
+
+00:10:28.562 --> 00:10:34.962
+<v Ben>than P three-eighty-four or P five-twenty-one", plus modern elliptic-curve signing schemes.
+
+00:10:35.089 --> 00:10:36.769
+<v Nora>[cutting in, sharp] Meaning by exclusion...
+
+00:10:36.889 --> 00:10:44.289
+<v Nora>two-hundred-and-fifty-six-bit elliptic curves! P two-fifty-six and Curve twenty-five five nineteen — the workhorses of
+
+00:10:44.369 --> 00:10:48.689
+<v Nora>web traffic and messaging. Meanwhile, what did the N S A offer as a
+
+00:10:48.769 --> 00:10:51.369
+<v Nora>stopgap if you can't switch signatures yet?
+
+00:10:51.889 --> 00:10:57.569
+<v Nora>Three-thousand-and-seventy-two-bit R S A — even footnoting R S A twenty forty-eight for legacy
+
+00:10:57.649 --> 00:10:57.969
+<v Nora>gear!
+
+00:10:58.449 --> 00:11:01.889
+<v Ben>You don't hand out R S A as a lifeboat if R S A
+
+00:11:02.049 --> 00:11:08.689
+<v Ben>just sank! Plus, R S A Laboratories published a twenty-forty-eight-bit challenge number in nineteen
+
+00:11:08.769 --> 00:11:13.809
+<v Ben>ninety-one so anyone who breaks it can prove it instantly — just post the
+
+00:11:13.889 --> 00:11:16.049
+<v Ben>two primes, no method revealed.
+
+00:11:16.689 --> 00:11:23.329
+<v Ben>Nobody has. So Valsorda's working guess: R S A may hold as a stopgap,
+
+00:11:23.409 --> 00:11:26.769
+<v Ben>M L KEM and M L D S A are fine — the N
+
+00:11:26.849 --> 00:11:30.929
+<v Ben>S A even reversed itself to allow hybrid M L KEM — and the
+
+00:11:31.089 --> 00:11:36.409
+<v Ben>real shock may be weakened two-hundred-and-fifty-six-bit elliptic curves.
+
+00:11:36.409 --> 00:11:41.489
+<v Nora>And "not immediate and widespread" can mean an attack that works, yet is so
+
+00:11:41.569 --> 00:11:46.049
+<v Nora>expensive only a handful of very rich organisations could run it today.
+
+00:11:46.769 --> 00:11:51.329
+<v Nora>Trouble is, cryptographic attacks only ever get faster and cheaper.
+
+00:11:51.329 --> 00:11:53.409
+<v Ben>Which brings us to Bitcoin.
+
+00:11:53.409 --> 00:11:57.569
+<v Nora>[warm, wry] Bitcoin uses its own two-hundred-and-fifty-six-bit elliptic curve.
+
+00:11:57.609 --> 00:12:01.729
+<v Nora>The N S A doesn't use it, so nobody's confirmed it's touched — though
+
+00:12:01.809 --> 00:12:06.369
+<v Nora>Elon Musk still quoted Grok to joke that Bitcoin is safe, "for now."
+
+00:12:06.449 --> 00:12:10.209
+<v Ben>Bitcoin has an uglier upgrade problem than a bank.
+
+00:12:10.289 --> 00:12:14.609
+<v Ben>A bank pushes an update; nobody controls Bitcoin.
+
+00:12:14.769 --> 00:12:21.969
+<v Ben>Switching to post-quantum signatures takes a community-wide fork, heavier signatures clogging blocks, and every
+
+00:12:22.129 --> 00:12:23.569
+<v Ben>holder moving coins.
+
+00:12:23.569 --> 00:12:28.249
+<v Nora>Leaving a brutal dilemma: what about coins nobody moves?
+
+00:12:28.609 --> 00:12:34.769
+<v Nora>Several million early bitcoins — lost wallets and Satoshi Nakamoto's untouched stash — sit
+
+00:12:34.849 --> 00:12:38.489
+<v Nora>in older addresses with exposed public keys on the ledger.
+
+00:12:38.849 --> 00:12:44.529
+<v Nora>If elliptic curves crack, do you break Bitcoin's sacred rule and freeze dormant wallets...
+
+00:12:44.609 --> 00:12:47.489
+<v Nora>or watch billions get looted and dumped?
+
+00:12:47.531 --> 00:12:52.331
+<v Ben>Though banks aren't nimble either — hauling decades of old card terminals and legacy
+
+00:12:52.411 --> 00:12:56.171
+<v Ben>plumbing. Turning that whole tanker around takes years.
+
+00:12:56.171 --> 00:12:59.611
+<v Nora>[pivoting, challenging] Okay, Ben — let's clash on the hype question.
+
+00:12:59.851 --> 00:13:02.491
+<v Nora>You've been raising your eyebrow through half of this.
+
+00:13:02.491 --> 00:13:05.851
+<v Ben>[sceptical, measured] I'm sceptical of billionaire vagueposting, yes!
+
+00:13:06.091 --> 00:13:11.291
+<v Ben>Look at the incentives: Anthropic just went public, Matthew Prince has a law degree
+
+00:13:11.371 --> 00:13:17.291
+<v Ben>rather than a doctorate in cryptography, and he deleted his scariest reply within hours.
+
+00:13:17.491 --> 00:13:22.971
+<v Ben>After weeks of crying wolf ending in Monday's galactic paper, scepticism is healthy.
+
+00:13:22.971 --> 00:13:25.291
+<v Nora>[cutting in, firm] Too cynical for THIS room, Ben.
+
+00:13:25.491 --> 00:13:30.331
+<v Nora>Prince fumbled the comms — he admitted "pulling my hair out" over the timing.
+
+00:13:30.411 --> 00:13:38.571
+<v Nora>But look at Wednesday's signatories: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, Open A I,
+
+00:13:38.651 --> 00:13:39.451
+<v Nora>Oracle—
+
+00:13:39.451 --> 00:13:42.411
+<v Ben>Tech giants sign press releases every week—
+
+00:13:42.411 --> 00:13:46.331
+<v Nora>[cutting in, sharper] Not alongside the N S A, the White House, Sissa, Britain's
+
+00:13:46.411 --> 00:13:52.251
+<v Nora>National Cyber Security Centre, AND Australia's cyber agency inside twenty-four hours!
+
+00:13:52.331 --> 00:13:54.251
+<v Nora>Look at APPLE on that list.
+
+00:13:54.331 --> 00:13:57.851
+<v Nora>Apple has ZERO reason to pump rivals' A I hype.
+
+00:13:57.931 --> 00:14:03.611
+<v Nora>Eight bitter rivals and three Western intelligence agencies don't align overnight on vibes.
+
+00:14:03.611 --> 00:14:06.091
+<v Ben>[conceding slightly] Fair shot on Apple and the agencies.
+
+00:14:06.171 --> 00:14:08.011
+<v Ben>I buy the briefing was real.
+
+00:14:08.051 --> 00:14:10.491
+<v Ben>What I resist is panic.
+
+00:14:10.571 --> 00:14:14.811
+<v Ben>Former U K cyber chief Ciaran Martin told The Guardian his read is that
+
+00:14:14.891 --> 00:14:20.331
+<v Ben>officials see A I maths "shortening the lifespan" of current locks and are dissatisfied
+
+00:14:20.411 --> 00:14:24.891
+<v Ben>with slow upgrades — so they seized this moment to jolt industry awake.
+
+00:14:25.024 --> 00:14:27.611
+<v Nora>Which is basically Y two K again!
+
+00:14:27.771 --> 00:14:31.851
+<v Nora>People joke Y two K was a hoax ONLY because engineers worked flat out
+
+00:14:32.011 --> 00:14:38.739
+<v Nora>before midnight. If this migration succeeds, folks in twenty thirty-one will swear Prince overreacted.
+
+00:14:38.739 --> 00:14:41.171
+<v Ben>[warm, laughing] The curse of cybersecurity.
+
+00:14:41.211 --> 00:14:45.531
+<v Ben>So let's get practical: what should an ordinary listener actually do?
+
+00:14:45.499 --> 00:14:53.019
+<v Nora>First, breathe. Browsing, banking, and messaging aren't collapsing tomorrow — most web traffic is
+
+00:14:53.099 --> 00:14:57.819
+<v Nora>already wrapped in post-quantum hybrids, and banks carry fraud protection.
+
+00:14:57.939 --> 00:15:03.899
+<v Nora>And do NOT panic-change passwords: passwords and A E S aren't implicated.
+
+00:15:03.899 --> 00:15:10.859
+<v Ben>What about "harvest now, decrypt later" — spies recording encrypted traffic today to unlock
+
+00:15:11.019 --> 00:15:17.179
+<v Ben>years from now? Cambridge professor Jon Crowcroft put it well in The Guardian: "For
+
+00:15:17.299 --> 00:15:22.299
+<v Ben>many people, having some spooks in twenty thirty see our data from twenty twenty-six
+
+00:15:22.699 --> 00:15:26.619
+<v Ben>might not be too much of a worry, but for some, this could be
+
+00:15:26.779 --> 00:15:33.139
+<v Ben>bad." Urgent for state secrets and medical archives; less scary for dinner plans.
+
+00:15:33.579 --> 00:15:36.099
+<v Nora>Six scary words from Matthew Prince.
+
+00:15:36.379 --> 00:15:42.699
+<v Nora>Six much calmer ones from Filippo Valsorda: "Make sure you can update things." Turn
+
+00:15:42.779 --> 00:15:48.379
+<v Nora>on automatic updates on your phone, laptop, browser, and messaging apps — almost all
+
+00:15:48.459 --> 00:15:50.539
+<v Nora>the switch happens invisibly.
+
+00:15:50.539 --> 00:15:57.019
+<v Ben>Plus dodge the scams. Panic breeds phishing, especially for crypto holders.
+
+00:15:57.179 --> 00:16:03.819
+<v Ben>Never click a "migrate your wallet to post-quantum" link; wait for official wallet guidance.
+
+00:16:03.859 --> 00:16:08.539
+<v Ben>And if you run servers, switch on hybrid post-quantum encryption now.
+
+00:16:08.539 --> 00:16:14.299
+<v Nora>[slower, reflective] That leaves us, Thursday, December third, honestly in the fog.
+
+00:16:14.419 --> 00:16:19.179
+<v Nora>We still don't know which A I labs disclosed what, which exact algorithms were
+
+00:16:19.259 --> 00:16:22.459
+<v Nora>hit, or how practical the attack is.
+
+00:16:22.539 --> 00:16:26.539
+<v Nora>Two U S lawmakers have already asked Anthropic and Open A I for a
+
+00:16:26.819 --> 00:16:27.899
+<v Nora>classified briefing.
+
+00:16:27.899 --> 00:16:33.659
+<v Ben>And Matthew Prince promised Cloudflare's status and timeline Thursday morning U S time —
+
+00:16:33.739 --> 00:16:38.192
+<v Ben>our first real hint whether the clock counts in months or years.
+
+00:16:38.246 --> 00:16:43.019
+<v Ben>As he wrote in his calmer follow-up: "We're not doomed, the researchers have been
+
+00:16:43.139 --> 00:16:48.699
+<v Ben>responsible and we have time before any potential techniques are released, but this is
+
+00:16:48.779 --> 00:16:50.299
+<v Ben>no longer a drill."
+
+00:16:50.299 --> 00:16:54.379
+<v Nora>[warm, dry] Update your devices, dodge the scammers, and spare a thought for the
+
+00:16:54.499 --> 00:16:58.059
+<v Nora>cryptographers tonight — they're in for a long winter.
+
+00:16:58.139 --> 00:17:00.459
+<v Ben>Thanks for coming down the rabbit hole with us.
+
+00:17:00.499 --> 00:17:01.819
+<v Ben>We'll see you next time.
